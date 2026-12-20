@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:29:08.407Z",
+  "generatedAt": "2026-12-20T22:39:58.198Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -265,6 +265,12 @@
       "name": "GEN",
       "items": [
         {
+          "title": "10x Genomics Doubles Down on Clinical Collaborations",
+          "link": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+          "pubDate": "2026-12-20T21:25:06.000Z",
+          "description": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026. The post 10x Genomics Doubles Down on Clinical Collaborations appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
+        {
           "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
           "link": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
           "pubDate": "2026-12-18T02:08:56.000Z",
@@ -317,12 +323,6 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
           "pubDate": "2026-12-16T17:00:53.000Z",
           "description": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consistency. The post Using Wearable Tech and AI to Model Biologics Production appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Three Strategies That Improve Downstream Productivity",
-          "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
-          "pubDate": "2026-12-16T17:00:49.000Z",
-          "description": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That Improve Downstream Productivity appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },

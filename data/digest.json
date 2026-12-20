@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:29:09.463Z",
+  "generatedAt": "2026-12-20T22:39:59.404Z",
   "date": "2026-12-20",
   "counts": {
     "headlines": 62,
@@ -9,7 +9,7 @@
   },
   "window": {
     "from": "2026-12-07T14:00:00.000Z",
-    "to": "2026-12-19T11:00:38.000Z"
+    "to": "2026-12-20T21:25:06.000Z"
   },
   "buckets": [
     {
@@ -33,8 +33,8 @@
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 6,
-      "share": 10
+      "count": 7,
+      "share": 12
     },
     {
       "id": "people",
@@ -45,8 +45,8 @@
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 5,
-      "share": 8
+      "count": 4,
+      "share": 7
     },
     {
       "id": "funding",
@@ -671,6 +671,24 @@
       "score": 5
     },
     {
+      "title": "10x Genomics Doubles Down on Clinical Collaborations",
+      "link": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+      "pubDate": "2026-12-20T21:25:06.000Z",
+      "summary": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026.",
+      "source": "GEN",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "GEN"
+      ],
+      "merged": [],
+      "score": 4
+    },
+    {
       "title": "This week in charts: Which biotech VCs team up the most?",
       "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
       "pubDate": "2026-12-18T15:48:00.000Z",
@@ -938,24 +956,6 @@
       ],
       "outlets": [
         "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
-      "link": "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/",
-      "pubDate": "2026-12-17T17:48:09.000Z",
-      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment resistance.",
-      "source": "GEN",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "GEN"
       ],
       "merged": [],
       "score": 3
@@ -1281,9 +1281,9 @@
         "other": 20,
         "readout": 12,
         "regulatory": 9,
-        "deal": 6,
+        "deal": 7,
         "people": 6,
-        "science": 5,
+        "science": 4,
         "funding": 1,
         "setback": 1
       }
