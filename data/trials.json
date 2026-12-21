@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T23:54:56.443Z",
+  "generatedAt": "2026-12-21T13:49:43.629Z",
   "basis": "Drugs whose first registered trial began in 2019 or later, ranked by how many live industry-sponsored Phase 2–3 trials each is the subject of.",
   "novelSince": "2019-01-01",
   "source": "ClinicalTrials.gov API v2",
-  "studiesConsidered": 8757,
+  "studiesConsidered": 8778,
   "drugs": [
     {
       "name": "BL-B01D1",
@@ -13,7 +13,7 @@
       "condition": "Non-small Cell Lung Cancer",
       "enrolment": 11677,
       "lastUpdate": "2026-11-17",
-      "link": "https://clinicaltrials.gov/study/NCT05880706"
+      "link": "https://clinicaltrials.gov/study/NCT06042894"
     },
     {
       "name": "Sacituzumab tirumotecan",
@@ -22,8 +22,8 @@
       "sponsor": "Merck Sharp & Dohme LLC",
       "condition": "Non-small Cell Lung Cancer (NSCLC)",
       "enrolment": 16228,
-      "lastUpdate": "2026-12-14",
-      "link": "https://clinicaltrials.gov/study/NCT06824467"
+      "lastUpdate": "2026-12-18",
+      "link": "https://clinicaltrials.gov/study/NCT06312137"
     },
     {
       "name": "Pumitamig",
@@ -31,9 +31,19 @@
       "phase": "Phase 3",
       "sponsor": "Bristol-Myers Squibb",
       "condition": "Non-small Cell Lung Cancer",
-      "enrolment": 14123,
-      "lastUpdate": "2026-12-10",
-      "link": "https://clinicaltrials.gov/study/NCT07325136"
+      "enrolment": 14403,
+      "lastUpdate": "2026-12-17",
+      "link": "https://clinicaltrials.gov/study/NCT07160725"
+    },
+    {
+      "name": "Adebrelimab",
+      "trials": 18,
+      "phase": "Phase 3",
+      "sponsor": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
+      "condition": "Non-Small Cell Lung Cancer",
+      "enrolment": 6509,
+      "lastUpdate": "2026-12-15",
+      "link": "https://clinicaltrials.gov/study/NCT07824882"
     },
     {
       "name": "Orforglipron",
@@ -43,7 +53,7 @@
       "condition": "Overweight",
       "enrolment": 20788,
       "lastUpdate": "2026-12-11",
-      "link": "https://clinicaltrials.gov/study/NCT06993792"
+      "link": "https://clinicaltrials.gov/study/NCT06948422"
     },
     {
       "name": "BL-M07D1",
@@ -53,17 +63,7 @@
       "condition": "HER2-positive Breast Cancer",
       "enrolment": 6358,
       "lastUpdate": "2026-10-27",
-      "link": "https://clinicaltrials.gov/study/NCT06114511"
-    },
-    {
-      "name": "Adebrelimab",
-      "trials": 17,
-      "phase": "Phase 3",
-      "sponsor": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
-      "condition": "Advanced Biliary Tract Cancer",
-      "enrolment": 6059,
-      "lastUpdate": "2026-12-09",
-      "link": "https://clinicaltrials.gov/study/NCT07071714"
+      "link": "https://clinicaltrials.gov/study/NCT06830889"
     },
     {
       "name": "Maridebart cafraglutide",
@@ -72,7 +72,7 @@
       "sponsor": "Amgen",
       "condition": "Obesity",
       "enrolment": 30633,
-      "lastUpdate": "2026-12-10",
+      "lastUpdate": "2026-12-17",
       "link": "https://clinicaltrials.gov/study/NCT07866066"
     },
     {
@@ -83,7 +83,7 @@
       "condition": "Ovarian Cancer",
       "enrolment": 5715,
       "lastUpdate": "2026-10-26",
-      "link": "https://clinicaltrials.gov/study/NCT07896005"
+      "link": "https://clinicaltrials.gov/study/NCT06199973"
     },
     {
       "name": "Volrustomig",
@@ -92,8 +92,8 @@
       "sponsor": "AstraZeneca",
       "condition": "Gastric Cancer",
       "enrolment": 6266,
-      "lastUpdate": "2026-12-11",
-      "link": "https://clinicaltrials.gov/study/NCT06943833"
+      "lastUpdate": "2026-12-18",
+      "link": "https://clinicaltrials.gov/study/NCT05489211"
     },
     {
       "name": "SYS6010",
@@ -103,7 +103,7 @@
       "condition": "Non-Small Cell Lung Cancer",
       "enrolment": 5573,
       "lastUpdate": "2026-12-11",
-      "link": "https://clinicaltrials.gov/study/NCT07241936"
+      "link": "https://clinicaltrials.gov/study/NCT07924111"
     }
   ]
 }
