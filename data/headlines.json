@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:59:53.684Z",
+  "generatedAt": "2026-12-21T21:17:09.411Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,60 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "FDA drafts guidance on statistical methods for pediatric drug work",
+          "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
+          "pubDate": "2026-12-21T19:34:57.000Z",
+          "description": "The FDA released draft guidance Monday on how drugmakers can use certain statistical methods to extrapolate information from adult trials to aid in pediatric drug development. It’s the latest in a ..."
+        },
+        {
+          "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+          "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+          "pubDate": "2026-12-21T19:19:34.000Z",
+          "description": "GSK is pausing enrollment in all studies testing its Hansoh-licensed antibody-drug conjugate as it investigates safety concerns related to fatal sepsis cases. A spokesperson for the company said in a statement to Endpoints News Monday ..."
+        },
+        {
+          "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
+          "link": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
+          "pubDate": "2026-12-21T17:57:36.000Z",
+          "description": "The German government's plans to reimburse drugmakers have been met with mixed reaction from companies, with some continuing to halt investment in the country while others make new pledges. Eli Lilly and Roche are among ..."
+        },
+        {
+          "title": "Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings",
+          "link": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
+          "pubDate": "2026-12-21T16:46:51.000Z",
+          "description": "The first biotechs to go through an initial public offering in 2027 could be a DNA damage response company and a blood vessel disorder startup. Artios Pharma and"
+        },
+        {
+          "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+          "link": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+          "pubDate": "2026-12-21T16:39:43.000Z",
+          "description": "Amgen is making a major bet on siRNA medicines, linking up with Soufflé Therapeutics in a broad collaboration that includes up to $7.1 billion in potential payments. That deal, announced in ..."
+        },
+        {
+          "title": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+          "link": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
+          "pubDate": "2026-12-21T16:37:40.000Z",
+          "description": "Plus news about Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech and cAMPfield Therapeutics. AstraZeneca ditches Silence Therapeutics: The UK pharma giant is ending its siRNA ..."
+        },
+        {
+          "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
+          "link": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
+          "pubDate": "2026-12-21T15:39:07.000Z",
+          "description": "The Senate passed a sweeping healthcare package Sunday that strengthens protections around generic drug approvals and cuts down on requirements for clinical assessments of biosimilars coming to market. The legislation is a win for the ..."
+        },
+        {
+          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+          "link": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+          "pubDate": "2026-12-21T15:07:52.000Z",
+          "description": "AbbVie is making another move in the weight-loss field — nearly two years after its first foray with Gubra — by licensing a Phase 3 GLP-1/GIP dual agonist from a China-based drug developer. The Chicago-area pharma giant ..."
+        },
+        {
+          "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+          "link": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
+          "pubDate": "2026-12-21T14:51:44.000Z",
+          "description": "A Cambridge, MA-based neuro drug developer has secured $86 million in Series C funds to launch a pivotal trial in the first half of 2027. The decade-old biotech, QurAlis, plans to use the money to ..."
+        },
         {
           "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
           "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
@@ -44,66 +98,18 @@
           "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
           "pubDate": "2026-12-21T03:12:44.000Z",
           "description": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ..."
-        },
-        {
-          "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
-          "link": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
-          "pubDate": "2026-12-19T11:00:38.000Z",
-          "description": "Welcome to the new Weekly You may notice our newsletter has a new look, but we’ll still deliver the biggest headlines of the week straight to your inbox every Saturday morning. I’m writing this newsletter ..."
-        },
-        {
-          "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
-          "link": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
-          "pubDate": "2026-12-18T18:39:39.000Z",
-          "description": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday. The ..."
-        },
-        {
-          "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
-          "link": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
-          "pubDate": "2026-12-18T18:31:34.000Z",
-          "description": "The FDA wants to scrap some paperwork requirements and add new quality management rules for clinical trial sponsors, according to a proposed policy change released Friday. The major overhaul of clinical trial regulations would be ..."
-        },
-        {
-          "title": "Germany takes a step to make its drug market more appealing to pharma companies",
-          "link": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
-          "pubDate": "2026-12-18T18:17:08.000Z",
-          "description": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ..."
-        },
-        {
-          "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
-          "link": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
-          "pubDate": "2026-12-18T15:45:08.000Z",
-          "description": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ..."
-        },
-        {
-          "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
-          "link": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
-          "pubDate": "2026-12-18T14:42:32.000Z",
-          "description": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power. We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well ..."
-        },
-        {
-          "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
-          "link": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
-          "pubDate": "2026-12-18T13:30:55.000Z",
-          "description": "Well, well, well. It’s that time of the year, when we drop the mask and tell you what we really think. It’s been a great year for biotech by many measures. Markets are mostly thriving ..."
-        },
-        {
-          "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
-          "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
-          "pubDate": "2026-12-18T12:00:49.000Z",
-          "description": "→ Sobi has lined up a replacement for future BioNTech chief Guido Oelkers. Tolga Tanguler will take over as CEO “on or around” Jan. 11, according to the ..."
-        },
-        {
-          "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
-          "link": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
-          "pubDate": "2026-12-18T11:00:02.000Z",
-          "description": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: FDA raises concerns about bias with Praxis trial",
+          "link": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
+          "pubDate": "2026-12-21T14:51:02.000Z",
+          "description": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection."
+        },
         {
           "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
           "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
@@ -187,18 +193,42 @@
           "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
           "pubDate": "2026-12-15T15:28:47.000Z",
           "description": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition."
-        },
-        {
-          "title": "STAT+: The top earning health tech CEOs",
-          "link": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
-          "pubDate": "2026-12-15T14:53:45.000Z",
-          "description": "In this edition of STAT's Health Tech: Top health tech CEO pay, Nobel laureate David Baker faces allegations of fake data, and more"
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+          "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+          "pubDate": "2026-12-21T18:05:00.000Z",
+          "description": "Through a broad deal with&nbsp;Souffl&eacute; Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver&nbsp;&mdash; a longstanding limitation."
+        },
+        {
+          "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+          "link": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+          "pubDate": "2026-12-21T17:15:00.000Z",
+          "description": "Though the therapy, ianalumab, recently got to market for Sj&ouml;gren&rsquo;s disease, analysts believe Monday&rsquo;s setback in immune thrombocytopenia could lower its upside."
+        },
+        {
+          "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+          "pubDate": "2026-12-21T16:39:00.000Z",
+          "description": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly&rsquo;s popular drug, but could be dosed every other week."
+        },
+        {
+          "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+          "link": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+          "pubDate": "2026-12-21T15:41:00.000Z",
+          "description": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
+        },
+        {
+          "title": "Senate passes healthcare package in Congress’ final hours",
+          "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+          "pubDate": "2026-12-21T14:35:00.000Z",
+          "description": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump&rsquo;s desk."
+        },
         {
           "title": "Novo to undercut Lilly on price with new obesity drug",
           "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
@@ -228,42 +258,18 @@
           "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
           "pubDate": "2026-12-17T17:13:00.000Z",
           "description": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma &mdash; and added billions to both companies' stock prices."
-        },
-        {
-          "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-          "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-          "pubDate": "2026-12-17T16:04:00.000Z",
-          "description": "Armed with one of the year&rsquo;s larger venture funding rounds, the company&nbsp;joins a slew of biotechs in a race to find a better treatment for COPD."
-        },
-        {
-          "title": "GSK gains COPD drug in buyout of stealthy startup",
-          "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-          "pubDate": "2026-12-16T21:00:00.000Z",
-          "description": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
-        },
-        {
-          "title": "Alkermes pops on new data for sleep drug",
-          "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-          "pubDate": "2026-12-16T17:14:00.000Z",
-          "description": "Results from a study focused on &ldquo;idiopathic hypersomnia&rdquo; reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-        },
-        {
-          "title": "Xenon bounces back with surprise win in depression study",
-          "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-          "pubDate": "2026-12-16T16:50:00.000Z",
-          "description": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future."
-        },
-        {
-          "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
-          "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-          "pubDate": "2026-12-16T16:27:35.000Z",
-          "description": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on &ldquo;in vivo&rdquo; cancer cell therapies not yet in the clinic."
         }
       ]
     },
     "gen": {
       "name": "GEN",
       "items": [
+        {
+          "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+          "link": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+          "pubDate": "2026-12-21T16:29:51.000Z",
+          "description": "Stanford bioengineering student Brian Bahr Goldshtein began research in high school, engineering SIRT7 proteins to study their relationship with lung carcinoma. This experience transformed Goldshtein's view on understanding research. The post Undergrad Researcher Engineers Proteins to Study Lung Carcinoma appeared first on GEN - Genetic Engineering and Biotechnology News."
+        },
         {
           "title": "10x Genomics Doubles Down on Clinical Collaborations",
           "link": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
@@ -317,18 +323,18 @@
           "link": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
           "pubDate": "2026-12-16T17:00:59.000Z",
           "description": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification methods are still holding the field back. The post Earthworm Drugs Hinge on Better Bioprocessing appeared first on GEN - Genetic Engineering and Biotechnology News."
-        },
-        {
-          "title": "Using Wearable Tech and AI to Model Biologics Production",
-          "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
-          "pubDate": "2026-12-16T17:00:53.000Z",
-          "description": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consistency. The post Using Wearable Tech and AI to Model Biologics Production appeared first on GEN - Genetic Engineering and Biotechnology News."
         }
       ]
     },
     "labiotech": {
       "name": "Labiotech",
       "items": [
+        {
+          "title": "The best biotech movies to watch this winter",
+          "link": "https://www.labiotech.eu/best-biotech/best-biotech-movies/",
+          "pubDate": "2026-12-21T08:00:00.000Z",
+          "description": "Dive into the world of biotech cinema this holiday season! Our list of biotech movies offers the perfect blend of science and entertainment. The post The best biotech movies to watch this winter appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly"
+        },
         {
           "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
           "link": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/best-biotech/biotech-companies-new-york/",
           "pubDate": "2026-12-08T14:00:00.000Z",
           "description": "Discover eight leading biotech companies in New York, where public investment has propelled the city into a thriving biotech hub. The post Eight impactful biotech companies to know in New York appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly p"
-        },
-        {
-          "title": "CRISPR technology’s next wave: Ten companies to watch in 2027",
-          "link": "https://www.labiotech.eu/best-biotech/crispr-companies/",
-          "pubDate": "2026-12-07T14:00:00.000Z",
-          "description": "Driven by CASGEVY's success, the CRISPR field is experiencing substantial growth with a new wave of companies. The post CRISPR technology’s next wave: Ten companies to watch in 2027 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. "
         }
       ]
     }
