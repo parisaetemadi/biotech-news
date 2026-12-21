@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:39:58.198Z",
+  "generatedAt": "2026-12-21T12:59:53.684Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,42 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+          "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+          "pubDate": "2026-12-21T12:37:21.000Z",
+          "description": "Winning approval for its blood pressure drug was the simpler of the two tasks facing Mineralys Therapeutics. The harder one will be building sales in the face of competition from AstraZeneca, a company more than ..."
+        },
+        {
+          "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+          "link": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+          "pubDate": "2026-12-21T12:12:03.000Z",
+          "description": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ..."
+        },
+        {
+          "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
+          "link": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
+          "pubDate": "2026-12-21T12:09:55.000Z",
+          "description": "Novartis said Monday its antibody drug ianalumab flunked a Phase 3 trial in patients with an autoimmune disease known as primary immune thrombocytopenia (ITP). The setback comes less than a week after ianalumab"
+        },
+        {
+          "title": "FDA rejects Camurus’ acromegaly drug for the third time",
+          "link": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+          "pubDate": "2026-12-21T11:57:23.000Z",
+          "description": "The FDA has rejected Camurus’ self-injected med for a rare growth hormone disorder, marking another bump on the company’s long slog towards approval. The agency issued a complete response letter on Friday in response to ..."
+        },
+        {
+          "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+          "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+          "pubDate": "2026-12-21T06:30:53.000Z",
+          "description": "Ipsen is committing as much as $880 million to license an antibody-drug conjugate (ADC) for blood cancer from Corellia, marking the French drugmaker’s third investment in the sector in recent years. Ipsen will be responsible ..."
+        },
+        {
+          "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+          "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+          "pubDate": "2026-12-21T03:12:44.000Z",
+          "description": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ..."
+        },
         {
           "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
           "link": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
@@ -62,42 +98,6 @@
           "link": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
           "pubDate": "2026-12-18T11:00:02.000Z",
           "description": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ..."
-        },
-        {
-          "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-          "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
-          "pubDate": "2026-12-17T22:48:45.000Z",
-          "description": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch. But puzzlingly it will allow other providers to sell ..."
-        },
-        {
-          "title": "HHS cracks down on clinics' 340B eligibility",
-          "link": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
-          "pubDate": "2026-12-17T22:22:45.000Z",
-          "description": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday. The decision is the latest ..."
-        },
-        {
-          "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
-          "link": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
-          "pubDate": "2026-12-17T20:14:15.000Z",
-          "description": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA. In an adjoining room ..."
-        },
-        {
-          "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
-          "link": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
-          "pubDate": "2026-12-17T17:00:37.000Z",
-          "description": "Anthropic on Thursday released several hundred research ideas generated by AI agents powered by Claude, each sitting somewhere between a preliminary hypothesis and a proven discovery. The San Francisco tech giant described this AI-led work ..."
-        },
-        {
-          "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
-          "link": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
-          "pubDate": "2026-12-17T16:17:38.000Z",
-          "description": "Thermo Fisher taps former Novo exec: Novo’s former manufacturing head Henrik Wulff has joined Thermo Fisher as an advisor. This is one of his first posts after stepping down from his ..."
-        },
-        {
-          "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-          "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
-          "pubDate": "2026-12-17T15:50:57.000Z",
-          "description": "Umoja Biopharma and Legend Biotech have revealed promising clinical results from in vivo CAR-T, the burgeoning field in which engineered viruses reprogram a patient’s immune cells to fight cancer inside their body. Four of six ..."
         }
       ]
     },

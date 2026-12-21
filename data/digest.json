@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-20T22:39:59.404Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T12:59:54.202Z",
+  "date": "2026-12-21",
   "counts": {
     "headlines": 62,
-    "stories": 60,
+    "stories": 61,
     "sources": 6,
     "multiOutlet": 1
   },
   "window": {
     "from": "2026-12-07T14:00:00.000Z",
-    "to": "2026-12-20T21:25:06.000Z"
+    "to": "2026-12-21T12:37:21.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 20,
-      "share": 33
+      "count": 19,
+      "share": 31
     },
     {
       "id": "readout",
@@ -27,14 +27,14 @@
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 9,
-      "share": 15
+      "count": 11,
+      "share": 18
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
-      "count": 7,
-      "share": 12
+      "count": 8,
+      "share": 13
     },
     {
       "id": "people",
@@ -45,8 +45,8 @@
     {
       "id": "science",
       "label": "Science & tools",
-      "count": 4,
-      "share": 7
+      "count": 3,
+      "share": 5
     },
     {
       "id": "funding",
@@ -91,6 +91,60 @@
       "score": 8
     },
     {
+      "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+      "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+      "pubDate": "2026-12-21T06:30:53.000Z",
+      "summary": "Ipsen is committing as much as $880 million to license an antibody-drug conjugate (ADC) for blood cancer from Corellia, marking the French drugmaker’s third investment in the sector in recent years.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$880M",
+        "currency": "$",
+        "usdM": 880
+      },
+      "titleMoney": {
+        "raw": "$880M",
+        "currency": "$",
+        "usdM": 880
+      },
+      "phase": null,
+      "companies": [
+        "Ipsen"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+      "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+      "pubDate": "2026-12-21T03:12:44.000Z",
+      "summary": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$224M",
+        "currency": "$",
+        "usdM": 224
+      },
+      "titleMoney": {
+        "raw": "$224M",
+        "currency": "$",
+        "usdM": 224
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
       "title": "GSK gains COPD drug in buyout of stealthy startup",
       "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "pubDate": "2026-12-16T21:00:00.000Z",
@@ -115,55 +169,22 @@
       "score": 6
     },
     {
-      "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
-      "link": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
-      "pubDate": "2026-12-18T18:39:39.000Z",
-      "summary": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday.",
+      "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+      "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+      "pubDate": "2026-12-21T12:37:21.000Z",
+      "summary": "Winning approval for its blood pressure drug was the simpler of the two tasks facing Mineralys Therapeutics. The harder one will be building sales in the face of competition from AstraZeneca, a company more than ...",
       "source": "Endpoints News",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": null,
       "titleMoney": null,
       "phase": null,
-      "companies": [],
+      "companies": [
+        "AstraZeneca",
+        "Mineralys"
+      ],
       "outlets": [
         "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
-      "link": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
-      "pubDate": "2026-12-18T18:31:34.000Z",
-      "summary": "The FDA wants to scrap some paperwork requirements and add new quality management rules for clinical trial sponsors, according to a proposed policy change released Friday.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
-      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
-      "pubDate": "2026-12-18T17:21:39.000Z",
-      "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 5
@@ -199,6 +220,60 @@
       "score": 8
     },
     {
+      "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+      "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+      "pubDate": "2026-12-21T06:30:53.000Z",
+      "summary": "Ipsen is committing as much as $880 million to license an antibody-drug conjugate (ADC) for blood cancer from Corellia, marking the French drugmaker’s third investment in the sector in recent years.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$880M",
+        "currency": "$",
+        "usdM": 880
+      },
+      "titleMoney": {
+        "raw": "$880M",
+        "currency": "$",
+        "usdM": 880
+      },
+      "phase": null,
+      "companies": [
+        "Ipsen"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+      "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+      "pubDate": "2026-12-21T03:12:44.000Z",
+      "summary": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$224M",
+        "currency": "$",
+        "usdM": 224
+      },
+      "titleMoney": {
+        "raw": "$224M",
+        "currency": "$",
+        "usdM": 224
+      },
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
       "title": "GSK gains COPD drug in buyout of stealthy startup",
       "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "pubDate": "2026-12-16T21:00:00.000Z",
@@ -221,6 +296,83 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+      "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+      "pubDate": "2026-12-21T12:37:21.000Z",
+      "summary": "Winning approval for its blood pressure drug was the simpler of the two tasks facing Mineralys Therapeutics. The harder one will be building sales in the face of competition from AstraZeneca, a company more than ...",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca",
+        "Mineralys"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+      "link": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+      "pubDate": "2026-12-21T12:12:03.000Z",
+      "summary": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ...",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
+      "link": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
+      "pubDate": "2026-12-21T12:09:55.000Z",
+      "summary": "Novartis said Monday its antibody drug ianalumab flunked a Phase 3 trial in patients with an autoimmune disease known as primary immune thrombocytopenia (ITP).",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 3",
+      "companies": [
+        "Novartis"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "FDA rejects Camurus’ acromegaly drug for the third time",
+      "link": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+      "pubDate": "2026-12-21T11:57:23.000Z",
+      "summary": "The FDA has rejected Camurus’ self-injected med for a rare growth hormone disorder, marking another bump on the company’s long slog towards approval. The agency issued a complete response letter on Friday in response to ...",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
@@ -415,24 +567,6 @@
       "score": 5
     },
     {
-      "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-      "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
-      "pubDate": "2026-12-17T22:48:45.000Z",
-      "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
       "link": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/",
       "pubDate": "2026-12-17T18:03:40.000Z",
@@ -472,26 +606,6 @@
       "companies": [],
       "outlets": [
         "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-      "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
-      "pubDate": "2026-12-17T15:50:57.000Z",
-      "summary": "Umoja Biopharma and Legend Biotech have revealed promising clinical results from in vivo CAR-T, the burgeoning field in which engineered viruses reprogram a patient’s immune cells to fight cancer inside their body.",
-      "source": "Endpoints News",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Legend Biotech"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -743,26 +857,6 @@
       "score": 4
     },
     {
-      "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
-      "link": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
-      "pubDate": "2026-12-17T16:17:38.000Z",
-      "summary": "Thermo Fisher taps former Novo exec: Novo’s former manufacturing head Henrik Wulff has joined Thermo Fisher as an advisor. This is one of his first posts after stepping down from his ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Thermo Fisher"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
       "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
       "pubDate": "2026-12-16T12:00:00.000Z",
@@ -786,7 +880,7 @@
       "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
       "link": "https://endpoints.news/anthropic-launches-claude-conjectures-biopharmas-winners-and-losers-and-more/",
       "pubDate": "2026-12-19T11:00:38.000Z",
-      "summary": "Anthropic on Thursday released several hundred research ideas generated by AI agents powered by Claude, each sitting somewhere between a preliminary hypothesis and a proven discovery.",
+      "summary": "Welcome to the new Weekly You may notice our newsletter has a new look, but we’ll still deliver the biggest headlines of the week straight to your inbox every Saturday morning.",
       "source": "Endpoints News",
       "bucket": "other",
       "bucketLabel": "Everything else",
@@ -797,13 +891,7 @@
       "outlets": [
         "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
-          "link": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
-          "source": "Endpoints News"
-        }
-      ],
+      "merged": [],
       "score": 3
     },
     {
@@ -902,66 +990,20 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "The future of biotech: What 2026 means for 2027",
-      "link": "https://www.labiotech.eu/podcast/the-future-of-biotech-what-2026-means-for-2027/",
-      "pubDate": "2026-12-18T09:00:00.000Z",
-      "summary": "In our final episode of the year with live guests, we're joined by two partners from global strategy consultancy L.E.K. Consulting, who advise pharma, biotech and investors on strategy and dealmaking.",
-      "source": "Labiotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "HHS cracks down on clinics' 340B eligibility",
-      "link": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
-      "pubDate": "2026-12-17T22:22:45.000Z",
-      "summary": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday.",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
-      "link": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
-      "pubDate": "2026-12-17T20:14:15.000Z",
-      "summary": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA.",
-      "source": "Endpoints News",
-      "bucket": "science",
-      "bucketLabel": "Science & tools",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Merck",
-        "Moderna"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
+    {
+      "raw": "$880M",
+      "usdM": 880,
+      "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+      "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+      "source": "Endpoints News",
+      "companies": [
+        "Ipsen"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
     {
       "raw": "$285M",
       "usdM": 285,
@@ -970,6 +1012,15 @@
       "source": "BioPharma Dive",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
+    },
+    {
+      "raw": "$224M",
+      "usdM": 224,
+      "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+      "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Deals & M&A"
     }
   ],
   "companies": [
@@ -984,25 +1035,34 @@
       "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/"
     },
     {
+      "name": "AstraZeneca",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Everything else"
+      ],
+      "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+      "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/"
+    },
+    {
       "name": "Merck",
-      "mentions": 3,
+      "mentions": 2,
       "buckets": [
         "Trial data",
-        "Cuts & setbacks",
-        "Science & tools"
+        "Cuts & setbacks"
       ],
       "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
       "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
     },
     {
-      "name": "Moderna",
+      "name": "Novartis",
       "mentions": 2,
       "buckets": [
         "Trial data",
-        "Science & tools"
+        "Regulatory"
       ],
-      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss"
+      "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
+      "link": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/"
     },
     {
       "name": "Alkermes",
@@ -1021,15 +1081,6 @@
       ],
       "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
       "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/"
-    },
-    {
-      "name": "AstraZeneca",
-      "mentions": 1,
-      "buckets": [
-        "Everything else"
-      ],
-      "title": "ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-      "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss"
     },
     {
       "name": "BioNTech",
@@ -1059,13 +1110,13 @@
       "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/"
     },
     {
-      "name": "Legend Biotech",
+      "name": "Ipsen",
       "mentions": 1,
       "buckets": [
-        "Trial data"
+        "Deals & M&A"
       ],
-      "title": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
-      "link": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/"
+      "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+      "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/"
     },
     {
       "name": "Lilly",
@@ -1077,36 +1128,22 @@
       "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/"
     },
     {
-      "name": "Novartis",
+      "name": "Mineralys",
       "mentions": 1,
       "buckets": [
         "Regulatory"
       ],
-      "title": "Novartis drug cleared for severe autoimmune disease",
-      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss"
+      "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+      "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/"
     }
   ],
   "phases": [
     {
       "phase": "Phase 3",
-      "count": 1
+      "count": 2
     }
   ],
   "history": [
-    {
-      "date": "2026-12-07",
-      "stories": 70,
-      "buckets": {
-        "other": 20,
-        "readout": 16,
-        "regulatory": 13,
-        "people": 7,
-        "funding": 6,
-        "deal": 5,
-        "setback": 2,
-        "science": 1
-      }
-    },
     {
       "date": "2026-12-08",
       "stories": 61,
@@ -1284,6 +1321,20 @@
         "deal": 7,
         "people": 6,
         "science": 4,
+        "funding": 1,
+        "setback": 1
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "stories": 61,
+      "buckets": {
+        "other": 19,
+        "readout": 12,
+        "regulatory": 11,
+        "deal": 8,
+        "people": 6,
+        "science": 3,
         "funding": 1,
         "setback": 1
       }
