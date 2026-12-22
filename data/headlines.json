@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:44:17.936Z",
+  "generatedAt": "2026-12-22T12:43:28.437Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,30 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+          "link": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+          "pubDate": "2026-12-22T12:13:21.000Z",
+          "description": "AstraZeneca and MacroGenics are ending development of their respective PD-1xCTLA-4 bispecific antibodies for cancer in a major blow to the troubled drug class. AstraZeneca said Tuesday it is dropping volrustomig based ..."
+        },
+        {
+          "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+          "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+          "pubDate": "2026-12-22T12:04:57.000Z",
+          "description": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti. Regulators greenlit anito-cel, which will be ..."
+        },
+        {
+          "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+          "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+          "pubDate": "2026-12-22T12:00:55.000Z",
+          "description": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ..."
+        },
+        {
+          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+          "pubDate": "2026-12-22T11:45:36.000Z",
+          "description": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ..."
+        },
         {
           "title": "FDA drafts guidance on statistical methods for pediatric drug work",
           "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
@@ -40,10 +64,10 @@
           "description": "Amgen is making a major bet on siRNA medicines, linking up with Soufflé Therapeutics in a broad collaboration that includes up to $7.1 billion in potential payments. That deal, announced in ..."
         },
         {
-          "title": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+          "title": "AstraZeneca ends Silence partnership; J&J's T cell engager pact with Veraxa",
           "link": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
           "pubDate": "2026-12-21T16:37:40.000Z",
-          "description": "Plus news about Vistagen Therapeutics, Kodiak Sciences, Protara Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Johnson & Johnson, Veraxa Biotech and cAMPfield Therapeutics. AstraZeneca ditches Silence Therapeutics: The UK pharma giant is ending its siRNA ..."
+          "description": "Plus, news about Cure Ventures, Vistagen Therapeutics, cAMPfield Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Kodiak Sciences and Protara Therapeutics. AstraZeneca ditches Silence Therapeutics: The UK pharma giant is ending its siRNA partnership with Silence ..."
         },
         {
           "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
@@ -74,36 +98,18 @@
           "link": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
           "pubDate": "2026-12-21T12:12:03.000Z",
           "description": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ..."
-        },
-        {
-          "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
-          "link": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
-          "pubDate": "2026-12-21T12:09:55.000Z",
-          "description": "Novartis said Monday its antibody drug ianalumab flunked a Phase 3 trial in patients with an autoimmune disease known as primary immune thrombocytopenia (ITP). The setback comes less than a week after ianalumab"
-        },
-        {
-          "title": "FDA rejects Camurus’ acromegaly drug for the third time",
-          "link": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
-          "pubDate": "2026-12-21T11:57:23.000Z",
-          "description": "The FDA has rejected Camurus’ self-injected med for a rare growth hormone disorder, marking another bump on the company’s long slog towards approval. The agency issued a complete response letter on Friday in response to ..."
-        },
-        {
-          "title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
-          "link": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
-          "pubDate": "2026-12-21T06:30:53.000Z",
-          "description": "Ipsen is committing as much as $880 million to license an antibody-drug conjugate (ADC) for blood cancer from Corellia, marking the French drugmaker’s third investment in the sector in recent years. Ipsen will be responsible ..."
-        },
-        {
-          "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
-          "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
-          "pubDate": "2026-12-21T03:12:44.000Z",
-          "description": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "pubDate": "2026-12-22T12:20:56.000Z",
+          "description": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy."
+        },
         {
           "title": "STAT+: FDA raises concerns about bias with Praxis trial",
           "link": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
@@ -187,18 +193,18 @@
           "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
           "pubDate": "2026-12-15T16:45:31.000Z",
           "description": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail."
-        },
-        {
-          "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
-          "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-          "pubDate": "2026-12-15T15:28:47.000Z",
-          "description": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+          "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+          "pubDate": "2026-12-22T12:00:00.000Z",
+          "description": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape &mdash; or shrink &mdash; a deal-making boom worth billions.&nbsp;"
+        },
         {
           "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
           "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
@@ -252,12 +258,6 @@
           "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
           "pubDate": "2026-12-18T11:00:00.000Z",
           "description": "Genmab&rsquo;s revenue is mostly based on royalties. Now, three &ldquo;landmark&rdquo; studies have triggered a potential blockbuster turnaround."
-        },
-        {
-          "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-          "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-          "pubDate": "2026-12-17T17:13:00.000Z",
-          "description": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma &mdash; and added billions to both companies' stock prices."
         }
       ]
     },
