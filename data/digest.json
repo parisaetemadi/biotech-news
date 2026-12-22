@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:37:16.778Z",
+  "generatedAt": "2026-12-22T23:55:40.317Z",
   "date": "2026-12-22",
   "counts": {
     "headlines": 62,
@@ -9,7 +9,7 @@
   },
   "window": {
     "from": "2026-12-09T09:00:00.000Z",
-    "to": "2026-12-22T18:47:11.000Z"
+    "to": "2026-12-22T21:16:00.000Z"
   },
   "buckets": [
     {
@@ -19,14 +19,14 @@
       "share": 31
     },
     {
-      "id": "deal",
-      "label": "Deals & M&A",
-      "count": 13,
-      "share": 22
-    },
-    {
       "id": "readout",
       "label": "Trial data",
+      "count": 12,
+      "share": 20
+    },
+    {
+      "id": "deal",
+      "label": "Deals & M&A",
       "count": 12,
       "share": 20
     },
@@ -43,16 +43,16 @@
       "share": 8
     },
     {
-      "id": "science",
-      "label": "Science & tools",
+      "id": "setback",
+      "label": "Cuts & setbacks",
       "count": 2,
       "share": 3
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 1,
-      "share": 2
+      "id": "science",
+      "label": "Science & tools",
+      "count": 2,
+      "share": 3
     }
   ],
   "leads": [
@@ -846,24 +846,6 @@
       "score": 4
     },
     {
-      "title": "This week in charts: Which biotech VCs team up the most?",
-      "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
-      "pubDate": "2026-12-18T15:48:00.000Z",
-      "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time.",
-      "source": "BioPharma Dive",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
       "link": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
       "pubDate": "2026-12-17T22:23:22.000Z",
@@ -918,6 +900,26 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "AstraZeneca axes bispecific cancer drug in research setback",
+      "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+      "pubDate": "2026-12-22T21:16:00.000Z",
+      "summary": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+      "source": "BioPharma Dive",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "FDA acting chief of staff to resign next month",
@@ -1068,10 +1070,11 @@
   "companies": [
     {
       "name": "AstraZeneca",
-      "mentions": 4,
+      "mentions": 5,
       "buckets": [
         "Deals & M&A",
         "Trial data",
+        "Cuts & setbacks",
         "Everything else"
       ],
       "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
@@ -1379,12 +1382,12 @@
       "stories": 59,
       "buckets": {
         "other": 18,
-        "deal": 13,
         "readout": 12,
+        "deal": 12,
         "regulatory": 8,
         "people": 5,
-        "science": 2,
-        "setback": 1
+        "setback": 2,
+        "science": 2
       }
     }
   ]

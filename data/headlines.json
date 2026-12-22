@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:37:16.152Z",
+  "generatedAt": "2026-12-22T23:55:39.629Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -200,6 +200,12 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "AstraZeneca axes bispecific cancer drug in research setback",
+          "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+          "pubDate": "2026-12-22T21:16:00.000Z",
+          "description": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; one projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation cancer therapies, analysts said.&nbsp;"
+        },
+        {
           "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
           "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
           "pubDate": "2026-12-22T17:20:00.000Z",
@@ -252,12 +258,6 @@
           "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
           "pubDate": "2026-12-18T16:53:00.000Z",
           "description": "Glemway, which the FDA approved Thursday, couldn&rsquo;t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share."
-        },
-        {
-          "title": "This week in charts: Which biotech VCs team up the most?",
-          "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
-          "pubDate": "2026-12-18T15:48:00.000Z",
-          "description": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time."
         }
       ]
     },
