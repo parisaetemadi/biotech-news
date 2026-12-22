@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-22T12:43:29.148Z",
+  "generatedAt": "2026-12-22T19:37:16.778Z",
   "date": "2026-12-22",
   "counts": {
     "headlines": 62,
-    "stories": 60,
+    "stories": 59,
     "sources": 6,
     "multiOutlet": 2
   },
   "window": {
-    "from": "2026-12-08T14:00:00.000Z",
-    "to": "2026-12-22T12:20:56.000Z"
+    "from": "2026-12-09T09:00:00.000Z",
+    "to": "2026-12-22T18:47:11.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 17,
-      "share": 28
+      "count": 18,
+      "share": 31
     },
     {
       "id": "deal",
@@ -25,28 +25,22 @@
       "share": 22
     },
     {
-      "id": "regulatory",
-      "label": "Regulatory",
+      "id": "readout",
+      "label": "Trial data",
       "count": 12,
       "share": 20
     },
     {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 9,
-      "share": 15
+      "id": "regulatory",
+      "label": "Regulatory",
+      "count": 8,
+      "share": 14
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 4,
-      "share": 7
-    },
-    {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 2,
-      "share": 3
+      "count": 5,
+      "share": 8
     },
     {
       "id": "science",
@@ -55,18 +49,57 @@
       "share": 3
     },
     {
-      "id": "funding",
-      "label": "Funding & IPOs",
+      "id": "setback",
+      "label": "Cuts & setbacks",
       "count": 1,
       "share": 2
     }
   ],
   "leads": [
     {
+      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+      "pubDate": "2026-12-22T17:06:00.000Z",
+      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$8 billion",
+        "currency": "$",
+        "usdM": 8000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Gilead",
+        "Johnson & Johnson",
+        "Legend Biotech"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+          "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 13
+    },
+    {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-      "pubDate": "2026-12-21T16:39:00.000Z",
-      "summary": "AbbVie is making another move in the weight-loss field — nearly two years after its first foray with Gubra — by licensing a Phase 3 GLP-1/GIP dual agonist from a China-based drug developer.",
+      "pubDate": "2026-12-22T15:46:59.000Z",
+      "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
       "source": "BioPharma Dive",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
@@ -80,51 +113,74 @@
         "currency": "$",
         "usdM": 2200
       },
-      "phase": "Phase 3",
+      "phase": null,
       "companies": [
         "AbbVie"
       ],
       "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
+        "STAT News (Biotech)",
+        "BioPharma Dive"
       ],
       "merged": [
         {
-          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
-          "link": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
-          "source": "Endpoints News"
+          "title": "AbbVie licenses obesity drug from Chinese company",
+          "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
         }
       ],
       "score": 9
     },
     {
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
-      "pubDate": "2026-12-22T12:20:56.000Z",
-      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+      "pubDate": "2026-12-22T15:53:40.000Z",
+      "summary": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
       "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "titleMoney": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "phase": null,
+      "companies": [
+        "Rhythm"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+      "link": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+      "pubDate": "2026-12-22T15:37:27.000Z",
+      "summary": "Gilead Sciences and Formation Bio are adding to their pipelines in separate deals announced this week. Gilead bought a preclinical protein therapeutic for $80 million from small San Diego biotech Tentarix Biotherapeutics, the latter company ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$80 million",
+        "currency": "$",
+        "usdM": 80
+      },
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Gilead",
-        "Johnson & Johnson",
-        "Legend Biotech"
+        "Gilead"
       ],
       "outlets": [
-        "STAT News (Biotech)",
         "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
+      "merged": [],
+      "score": 6
     },
     {
       "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
@@ -143,58 +199,6 @@
       "phase": null,
       "companies": [
         "AstraZeneca"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
-      "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
-      "pubDate": "2026-12-21T18:05:00.000Z",
-      "summary": "Through a broad deal with Souffl&eacute; Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation.",
-      "source": "BioPharma Dive",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$500M",
-        "currency": "$",
-        "usdM": 500
-      },
-      "titleMoney": {
-        "raw": "$500M",
-        "currency": "$",
-        "usdM": 500
-      },
-      "phase": null,
-      "companies": [
-        "Amgen"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
-      "link": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
-      "pubDate": "2026-12-21T16:39:43.000Z",
-      "summary": "Amgen is making a major bet on siRNA medicines, linking up with Soufflé Therapeutics in a broad collaboration that includes up to $7.1 billion in potential payments.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$7.1 billion",
-        "currency": "$",
-        "usdM": 7100
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Amgen"
       ],
       "outlets": [
         "Endpoints News"
@@ -205,10 +209,49 @@
   ],
   "stories": [
     {
+      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+      "pubDate": "2026-12-22T17:06:00.000Z",
+      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": {
+        "raw": "$8 billion",
+        "currency": "$",
+        "usdM": 8000
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Gilead",
+        "Johnson & Johnson",
+        "Legend Biotech"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "STAT News (Biotech)",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+          "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "source": "BioPharma Dive"
+        },
+        {
+          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 13
+    },
+    {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-      "pubDate": "2026-12-21T16:39:00.000Z",
-      "summary": "AbbVie is making another move in the weight-loss field — nearly two years after its first foray with Gubra — by licensing a Phase 3 GLP-1/GIP dual agonist from a China-based drug developer.",
+      "pubDate": "2026-12-22T15:46:59.000Z",
+      "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
       "source": "BioPharma Dive",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
@@ -222,51 +265,74 @@
         "currency": "$",
         "usdM": 2200
       },
-      "phase": "Phase 3",
+      "phase": null,
       "companies": [
         "AbbVie"
       ],
       "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
+        "STAT News (Biotech)",
+        "BioPharma Dive"
       ],
       "merged": [
         {
-          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
-          "link": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
-          "source": "Endpoints News"
+          "title": "AbbVie licenses obesity drug from Chinese company",
+          "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
         }
       ],
       "score": 9
     },
     {
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
-      "pubDate": "2026-12-22T12:20:56.000Z",
-      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+      "pubDate": "2026-12-22T15:53:40.000Z",
+      "summary": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
       "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "titleMoney": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "phase": null,
+      "companies": [
+        "Rhythm"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+      "link": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+      "pubDate": "2026-12-22T15:37:27.000Z",
+      "summary": "Gilead Sciences and Formation Bio are adding to their pipelines in separate deals announced this week. Gilead bought a preclinical protein therapeutic for $80 million from small San Diego biotech Tentarix Biotherapeutics, the latter company ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$80 million",
+        "currency": "$",
+        "usdM": 80
+      },
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Gilead",
-        "Johnson & Johnson",
-        "Legend Biotech"
+        "Gilead"
       ],
       "outlets": [
-        "STAT News (Biotech)",
         "Endpoints News"
       ],
-      "merged": [
-        {
-          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 8
+      "merged": [],
+      "score": 6
     },
     {
       "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
@@ -321,28 +387,82 @@
       "score": 6
     },
     {
-      "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
-      "link": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
-      "pubDate": "2026-12-21T16:39:43.000Z",
-      "summary": "Amgen is making a major bet on siRNA medicines, linking up with Soufflé Therapeutics in a broad collaboration that includes up to $7.1 billion in potential payments.",
+      "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+      "link": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+      "pubDate": "2026-12-22T18:47:11.000Z",
+      "summary": "The NIH has launched a trial of the addiction treatment naltrexone in children and young adults with long Covid, part of a larger effort to find therapies for the mysterious and debilitating post-infection condition.",
       "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$7.1 billion",
-        "currency": "$",
-        "usdM": 7100
-      },
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+      "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "pubDate": "2026-12-22T17:20:00.000Z",
+      "summary": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers.",
+      "source": "BioPharma Dive",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Amgen"
+        "Vertex"
+      ],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+      "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+      "pubDate": "2026-12-22T16:49:14.000Z",
+      "summary": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": "Phase 2",
+      "companies": [
+        "AstraZeneca",
+        "Incyte",
+        "Regeneron"
       ],
       "outlets": [
         "Endpoints News"
       ],
       "merged": [],
-      "score": 6
+      "score": 5
+    },
+    {
+      "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+      "link": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+      "pubDate": "2026-12-22T16:09:23.000Z",
+      "summary": "Cullinan Therapeutics said on Tuesday that its T cell engager showed “encouraging” early signs of efficacy across three autoimmune diseases. But a neurological side effect curbed investors’ excitement.",
+      "source": "Endpoints News",
+      "bucket": "readout",
+      "bucketLabel": "Trial data",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
@@ -422,52 +542,6 @@
       "score": 5
     },
     {
-      "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
-      "link": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
-      "pubDate": "2026-12-21T15:39:07.000Z",
-      "summary": "The Senate passed a sweeping healthcare package Sunday that strengthens protections around generic drug approvals and cuts down on requirements for clinical assessments of biosimilars coming to market.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
-      "link": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
-      "pubDate": "2026-12-21T14:51:44.000Z",
-      "summary": "A Cambridge, MA-based neuro drug developer has secured $86 million in Series C funds to launch a pivotal trial in the first half of 2027. The decade-old biotech, QurAlis, plans to use the money to ...",
-      "source": "Endpoints News",
-      "bucket": "funding",
-      "bucketLabel": "Funding & IPOs",
-      "money": {
-        "raw": "$86M",
-        "currency": "$",
-        "usdM": 86
-      },
-      "titleMoney": {
-        "raw": "$86M",
-        "currency": "$",
-        "usdM": 86
-      },
-      "phase": null,
-      "companies": [
-        "Lilly"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "FDA raises concerns about bias with Praxis trial",
       "link": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
       "pubDate": "2026-12-21T14:51:02.000Z",
@@ -481,45 +555,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
-      "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
-      "pubDate": "2026-12-21T12:37:21.000Z",
-      "summary": "Winning approval for its blood pressure drug was the simpler of the two tasks facing Mineralys Therapeutics. The harder one will be building sales in the face of competition from AstraZeneca, a company more than ...",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca",
-        "Mineralys"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
-      "link": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
-      "pubDate": "2026-12-21T12:12:03.000Z",
-      "summary": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ...",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 5
@@ -594,26 +629,6 @@
       "companies": [],
       "outlets": [
         "Labiotech"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-      "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "summary": "Genmab’s revenue is mostly based on royalties. Now, three \"landmark\" studies have triggered a potential blockbuster turnaround.",
-      "source": "BioPharma Dive",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Genmab"
-      ],
-      "outlets": [
-        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -754,24 +769,6 @@
       "score": 5
     },
     {
-      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
-      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "pubDate": "2026-12-15T16:45:31.000Z",
-      "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
       "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "pubDate": "2026-12-22T12:00:00.000Z",
@@ -826,26 +823,6 @@
       ],
       "outlets": [
         "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
-      "title": "AstraZeneca ends Silence partnership; J&J's T cell engager pact with Veraxa",
-      "link": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
-      "pubDate": "2026-12-21T16:37:40.000Z",
-      "summary": "Plus, news about Cure Ventures, Vistagen Therapeutics, cAMPfield Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Kodiak Sciences and Protara Therapeutics.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "Endpoints News"
       ],
       "merged": [],
       "score": 4
@@ -943,6 +920,60 @@
       "score": 4
     },
     {
+      "title": "FDA acting chief of staff to resign next month",
+      "link": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+      "pubDate": "2026-12-22T17:19:32.000Z",
+      "summary": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ...",
+      "source": "Endpoints News",
+      "bucket": "people",
+      "bucketLabel": "People & policy",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "A year of ‘AI doctors’",
+      "link": "https://endpoints.news/a-year-of-ai-doctors/",
+      "pubDate": "2026-12-22T14:56:51.000Z",
+      "summary": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
+      "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
+      "link": "https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "summary": "Discover what makes North Carolina’s Research Triangle Park’s life sciences and biotech ecosystem so successful.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
       "link": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
       "pubDate": "2026-12-22T12:13:21.000Z",
@@ -997,27 +1028,20 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Senate passes healthcare package in Congress’ final hours",
-      "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
-      "pubDate": "2026-12-21T14:35:00.000Z",
-      "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk.",
-      "source": "BioPharma Dive",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
+    {
+      "raw": "$10.1B",
+      "usdM": 10100,
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+      "source": "Endpoints News",
+      "companies": [
+        "Rhythm"
+      ],
+      "bucketLabel": "Deals & M&A"
+    },
     {
       "raw": "$2.2B",
       "usdM": 2200,
@@ -1039,26 +1063,15 @@
         "Amgen"
       ],
       "bucketLabel": "Deals & M&A"
-    },
-    {
-      "raw": "$86M",
-      "usdM": 86,
-      "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
-      "link": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
-      "source": "Endpoints News",
-      "companies": [
-        "Lilly"
-      ],
-      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
     {
       "name": "AstraZeneca",
-      "mentions": 5,
+      "mentions": 4,
       "buckets": [
         "Deals & M&A",
-        "Regulatory",
+        "Trial data",
         "Everything else"
       ],
       "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
@@ -1075,34 +1088,24 @@
       "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss"
     },
     {
-      "name": "Merck",
-      "mentions": 3,
+      "name": "Gilead",
+      "mentions": 2,
       "buckets": [
         "Regulatory",
-        "Trial data",
-        "Cuts & setbacks"
+        "Deals & M&A"
+      ],
+      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
+    },
+    {
+      "name": "Merck",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Trial data"
       ],
       "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
       "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/"
-    },
-    {
-      "name": "Amgen",
-      "mentions": 2,
-      "buckets": [
-        "Deals & M&A"
-      ],
-      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
-      "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/"
-    },
-    {
-      "name": "Lilly",
-      "mentions": 2,
-      "buckets": [
-        "Funding & IPOs",
-        "Regulatory"
-      ],
-      "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
-      "link": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/"
     },
     {
       "name": "Moderna",
@@ -1115,6 +1118,16 @@
       "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/"
     },
     {
+      "name": "Vertex",
+      "mentions": 2,
+      "buckets": [
+        "Trial data",
+        "Everything else"
+      ],
+      "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+      "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/"
+    },
+    {
       "name": "AbbVie",
       "mentions": 1,
       "buckets": [
@@ -1124,22 +1137,13 @@
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/"
     },
     {
-      "name": "Genmab",
+      "name": "Amgen",
       "mentions": 1,
       "buckets": [
-        "Trial data"
+        "Deals & M&A"
       ],
-      "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-      "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/"
-    },
-    {
-      "name": "Gilead",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
+      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+      "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/"
     },
     {
       "name": "Hansoh",
@@ -1149,6 +1153,15 @@
       ],
       "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
       "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/"
+    },
+    {
+      "name": "Incyte",
+      "mentions": 1,
+      "buckets": [
+        "Trial data"
+      ],
+      "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+      "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/"
     },
     {
       "name": "Johnson & Johnson",
@@ -1171,8 +1184,12 @@
   ],
   "phases": [
     {
+      "phase": "Phase 2",
+      "count": 1
+    },
+    {
       "phase": "Phase 3",
-      "count": 2
+      "count": 1
     }
   ],
   "history": [
@@ -1359,16 +1376,15 @@
     },
     {
       "date": "2026-12-22",
-      "stories": 60,
+      "stories": 59,
       "buckets": {
-        "other": 17,
+        "other": 18,
         "deal": 13,
-        "regulatory": 12,
-        "readout": 9,
-        "people": 4,
-        "setback": 2,
+        "readout": 12,
+        "regulatory": 8,
+        "people": 5,
         "science": 2,
-        "funding": 1
+        "setback": 1
       }
     }
   ]

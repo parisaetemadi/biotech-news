@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:43:28.437Z",
+  "generatedAt": "2026-12-22T19:37:16.152Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,48 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+          "link": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+          "pubDate": "2026-12-22T18:47:11.000Z",
+          "description": "The NIH has launched a trial of the addiction treatment naltrexone in children and young adults with long Covid, part of a larger effort to find therapies for the mysterious and debilitating post-infection condition. The ..."
+        },
+        {
+          "title": "FDA acting chief of staff to resign next month",
+          "link": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+          "pubDate": "2026-12-22T17:19:32.000Z",
+          "description": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ..."
+        },
+        {
+          "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+          "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+          "pubDate": "2026-12-22T16:49:14.000Z",
+          "description": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ..."
+        },
+        {
+          "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
+          "link": "https://endpoints.news/cullinan-reports-neurological-event-in-autoimmune-trial-stock-tumbles/",
+          "pubDate": "2026-12-22T16:09:23.000Z",
+          "description": "Cullinan Therapeutics said on Tuesday that its T cell engager showed “encouraging” early signs of efficacy across three autoimmune diseases. But a neurological side effect curbed investors’ excitement. One patient with rheumatoid arthritis experienced Grade ..."
+        },
+        {
+          "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+          "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+          "pubDate": "2026-12-22T15:53:40.000Z",
+          "description": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field. The success of Rhythm Pharmaceuticals’ genetic obesity medicine ..."
+        },
+        {
+          "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+          "link": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+          "pubDate": "2026-12-22T15:37:27.000Z",
+          "description": "Gilead Sciences and Formation Bio are adding to their pipelines in separate deals announced this week. Gilead bought a preclinical protein therapeutic for $80 million from small San Diego biotech Tentarix Biotherapeutics, the latter company ..."
+        },
+        {
+          "title": "A year of ‘AI doctors’",
+          "link": "https://endpoints.news/a-year-of-ai-doctors/",
+          "pubDate": "2026-12-22T14:56:51.000Z",
+          "description": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ..."
+        },
         {
           "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
           "link": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
@@ -56,54 +98,18 @@
           "link": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
           "pubDate": "2026-12-21T16:46:51.000Z",
           "description": "The first biotechs to go through an initial public offering in 2027 could be a DNA damage response company and a blood vessel disorder startup. Artios Pharma and"
-        },
-        {
-          "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
-          "link": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
-          "pubDate": "2026-12-21T16:39:43.000Z",
-          "description": "Amgen is making a major bet on siRNA medicines, linking up with Soufflé Therapeutics in a broad collaboration that includes up to $7.1 billion in potential payments. That deal, announced in ..."
-        },
-        {
-          "title": "AstraZeneca ends Silence partnership; J&J's T cell engager pact with Veraxa",
-          "link": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
-          "pubDate": "2026-12-21T16:37:40.000Z",
-          "description": "Plus, news about Cure Ventures, Vistagen Therapeutics, cAMPfield Therapeutics, Jupiter Neurosciences, Vibes Therapeutics, Fosun Pharma, Kodiak Sciences and Protara Therapeutics. AstraZeneca ditches Silence Therapeutics: The UK pharma giant is ending its siRNA partnership with Silence ..."
-        },
-        {
-          "title": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
-          "link": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
-          "pubDate": "2026-12-21T15:39:07.000Z",
-          "description": "The Senate passed a sweeping healthcare package Sunday that strengthens protections around generic drug approvals and cuts down on requirements for clinical assessments of biosimilars coming to market. The legislation is a win for the ..."
-        },
-        {
-          "title": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
-          "link": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
-          "pubDate": "2026-12-21T15:07:52.000Z",
-          "description": "AbbVie is making another move in the weight-loss field — nearly two years after its first foray with Gubra — by licensing a Phase 3 GLP-1/GIP dual agonist from a China-based drug developer. The Chicago-area pharma giant ..."
-        },
-        {
-          "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
-          "link": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
-          "pubDate": "2026-12-21T14:51:44.000Z",
-          "description": "A Cambridge, MA-based neuro drug developer has secured $86 million in Series C funds to launch a pivotal trial in the first half of 2027. The decade-old biotech, QurAlis, plans to use the money to ..."
-        },
-        {
-          "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
-          "link": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
-          "pubDate": "2026-12-21T12:37:21.000Z",
-          "description": "Winning approval for its blood pressure drug was the simpler of the two tasks facing Mineralys Therapeutics. The harder one will be building sales in the face of competition from AstraZeneca, a company more than ..."
-        },
-        {
-          "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
-          "link": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
-          "pubDate": "2026-12-21T12:12:03.000Z",
-          "description": "The FDA has rejected a drug designed to make it easier for some patients to get kidney transplants. Hansa Biopharma had sought approval for imlifidase to treat highly sensitized kidney transplant patients — those who have ..."
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+          "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+          "pubDate": "2026-12-22T15:46:59.000Z",
+          "description": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China."
+        },
         {
           "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
           "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
@@ -187,18 +193,24 @@
           "link": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
           "pubDate": "2026-12-15T18:56:23.000Z",
           "description": "Sanders plans to push for FDA reforms, and for lower drug prices."
-        },
-        {
-          "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
-          "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-          "pubDate": "2026-12-15T16:45:31.000Z",
-          "description": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail."
         }
       ]
     },
     "biopharmadive": {
       "name": "BioPharma Dive",
       "items": [
+        {
+          "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+          "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+          "pubDate": "2026-12-22T17:20:00.000Z",
+          "description": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers."
+        },
+        {
+          "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+          "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "pubDate": "2026-12-22T17:06:00.000Z",
+          "description": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
+        },
         {
           "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
           "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
@@ -246,18 +258,6 @@
           "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
           "pubDate": "2026-12-18T15:48:00.000Z",
           "description": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time."
-        },
-        {
-          "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-          "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-          "pubDate": "2026-12-18T15:13:00.000Z",
-          "description": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax."
-        },
-        {
-          "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-          "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-          "pubDate": "2026-12-18T11:00:00.000Z",
-          "description": "Genmab&rsquo;s revenue is mostly based on royalties. Now, three &ldquo;landmark&rdquo; studies have triggered a potential blockbuster turnaround."
         }
       ]
     },
@@ -330,6 +330,12 @@
       "name": "Labiotech",
       "items": [
         {
+          "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
+          "link": "https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/",
+          "pubDate": "2026-12-22T14:00:00.000Z",
+          "description": "Discover what makes North Carolina’s Research Triangle Park’s life sciences and biotech ecosystem so successful. The post Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is "
+        },
+        {
           "title": "The best biotech movies to watch this winter",
           "link": "https://www.labiotech.eu/best-biotech/best-biotech-movies/",
           "pubDate": "2026-12-21T08:00:00.000Z",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/best-biotech/preclinical-pulse-december-2026/",
           "pubDate": "2026-12-09T09:00:00.000Z",
           "description": "Delve into Labiotech's preclinical pulse of December 2026 and find out what research caught our eye in the last month. The post Preclinical Pulse: The research catching our eye in December 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly "
-        },
-        {
-          "title": "Eight impactful biotech companies to know in New York",
-          "link": "https://www.labiotech.eu/best-biotech/biotech-companies-new-york/",
-          "pubDate": "2026-12-08T14:00:00.000Z",
-          "description": "Discover eight leading biotech companies in New York, where public investment has propelled the city into a thriving biotech hub. The post Eight impactful biotech companies to know in New York appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly p"
         }
       ]
     }
