@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:55:40.317Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T12:20:21.037Z",
+  "date": "2026-12-23",
   "counts": {
     "headlines": 62,
     "stories": 59,
@@ -9,14 +9,14 @@
   },
   "window": {
     "from": "2026-12-09T09:00:00.000Z",
-    "to": "2026-12-22T21:16:00.000Z"
+    "to": "2026-12-23T09:30:00.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 18,
-      "share": 31
+      "count": 19,
+      "share": 32
     },
     {
       "id": "readout",
@@ -33,8 +33,8 @@
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 8,
-      "share": 14
+      "count": 7,
+      "share": 12
     },
     {
       "id": "people",
@@ -751,24 +751,6 @@
       "score": 5
     },
     {
-      "title": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-      "link": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-      "pubDate": "2026-12-15T18:56:23.000Z",
-      "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
-      "source": "STAT News (Biotech)",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
       "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "pubDate": "2026-12-22T12:00:00.000Z",
@@ -900,6 +882,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+      "pubDate": "2026-12-23T09:30:00.000Z",
+      "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "AstraZeneca axes bispecific cancer drug in research setback",
@@ -1197,20 +1197,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-09",
-      "stories": 56,
-      "buckets": {
-        "readout": 13,
-        "other": 13,
-        "deal": 8,
-        "regulatory": 6,
-        "funding": 5,
-        "people": 5,
-        "setback": 4,
-        "science": 2
-      }
-    },
-    {
       "date": "2026-12-10",
       "stories": 58,
       "buckets": {
@@ -1385,6 +1371,19 @@
         "readout": 12,
         "deal": 12,
         "regulatory": 8,
+        "people": 5,
+        "setback": 2,
+        "science": 2
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "stories": 59,
+      "buckets": {
+        "other": 19,
+        "readout": 12,
+        "deal": 12,
+        "regulatory": 7,
         "people": 5,
         "setback": 2,
         "science": 2

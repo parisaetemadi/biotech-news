@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:55:39.629Z",
+  "generatedAt": "2026-12-23T12:20:20.100Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -105,6 +105,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+          "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+          "pubDate": "2026-12-23T09:30:00.000Z",
+          "description": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler."
+        },
+        {
           "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
           "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
           "pubDate": "2026-12-22T15:46:59.000Z",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
           "pubDate": "2026-12-15T20:29:15.000Z",
           "description": "Highlights from the biggest hematology meeting of the year."
-        },
-        {
-          "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-          "link": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-          "pubDate": "2026-12-15T18:56:23.000Z",
-          "description": "Sanders plans to push for FDA reforms, and for lower drug prices."
         }
       ]
     },
