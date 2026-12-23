@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:20:20.100Z",
+  "generatedAt": "2026-12-23T19:16:49.464Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,18 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "The FDA's end-of-year trial modernization push",
+          "link": "https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/",
+          "pubDate": "2026-12-23T17:04:39.000Z",
+          "description": "The FDA is closing out the year with a flurry of action aimed at improving clinical trial policies. It’s an area the agency has focused on all year. But the FDA’s work in the last ..."
+        },
+        {
+          "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+          "link": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+          "pubDate": "2026-12-23T16:03:07.000Z",
+          "description": "Plus news about Pfizer, Servier, LeonaBio, Italfarmaco, JCR Pharmaceuticals, Foresee Pharmaceuticals, Mitovera, Protara Therapeutics and Camurus. MediciNova sinks on ALS failure: The company said its most advanced clinical trial, the Phase ..."
+        },
         {
           "title": "NIH testing addiction med naltrexone as a long Covid remedy",
           "link": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
@@ -86,24 +98,18 @@
           "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
           "pubDate": "2026-12-21T19:19:34.000Z",
           "description": "GSK is pausing enrollment in all studies testing its Hansoh-licensed antibody-drug conjugate as it investigates safety concerns related to fatal sepsis cases. A spokesperson for the company said in a statement to Endpoints News Monday ..."
-        },
-        {
-          "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
-          "link": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
-          "pubDate": "2026-12-21T17:57:36.000Z",
-          "description": "The German government's plans to reimburse drugmakers have been met with mixed reaction from companies, with some continuing to halt investment in the country while others make new pledges. Eli Lilly and Roche are among ..."
-        },
-        {
-          "title": "Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings",
-          "link": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
-          "pubDate": "2026-12-21T16:46:51.000Z",
-          "description": "The first biotechs to go through an initial public offering in 2027 could be a DNA damage response company and a blood vessel disorder startup. Artios Pharma and"
         }
       ]
     },
     "statnews": {
       "name": "STAT News (Biotech)",
       "items": [
+        {
+          "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+          "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+          "pubDate": "2026-12-23T14:43:37.000Z",
+          "description": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense."
+        },
         {
           "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
           "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
           "pubDate": "2026-12-16T09:30:00.000Z",
           "description": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
-        },
-        {
-          "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-          "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-          "pubDate": "2026-12-15T20:29:15.000Z",
-          "description": "Highlights from the biggest hematology meeting of the year."
         }
       ]
     },
@@ -200,10 +200,28 @@
       "name": "BioPharma Dive",
       "items": [
         {
+          "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+          "link": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+          "pubDate": "2026-12-23T16:01:00.000Z",
+          "description": "A verdict for &ldquo;COMP360,&rdquo; a synthetic form of psilocybin tested against&nbsp;hard-to-treat depression, should arrive by July 4 at the latest."
+        },
+        {
+          "title": "Where does Duchenne drug research go from here?",
+          "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+          "pubDate": "2026-12-23T15:01:00.000Z",
+          "description": "Despite another high-profile setback for Capricor&rsquo;s cell therapy, there&rsquo;s more innovation in the pipeline for the muscle-wasting disorder."
+        },
+        {
+          "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+          "pubDate": "2026-12-23T12:42:00.000Z",
+          "description": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials."
+        },
+        {
           "title": "AstraZeneca axes bispecific cancer drug in research setback",
           "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
           "pubDate": "2026-12-22T21:16:00.000Z",
-          "description": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; one projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation cancer therapies, analysts said.&nbsp;"
+          "description": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; once projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation cancer therapies, analysts said.&nbsp;"
         },
         {
           "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
@@ -240,24 +258,6 @@
           "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
           "pubDate": "2026-12-21T16:39:00.000Z",
           "description": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly&rsquo;s popular drug, but could be dosed every other week."
-        },
-        {
-          "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-          "link": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
-          "pubDate": "2026-12-21T15:41:00.000Z",
-          "description": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
-        },
-        {
-          "title": "Senate passes healthcare package in Congress’ final hours",
-          "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
-          "pubDate": "2026-12-21T14:35:00.000Z",
-          "description": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump&rsquo;s desk."
-        },
-        {
-          "title": "Novo to undercut Lilly on price with new obesity drug",
-          "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-          "pubDate": "2026-12-18T16:53:00.000Z",
-          "description": "Glemway, which the FDA approved Thursday, couldn&rsquo;t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share."
         }
       ]
     },

@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-23T12:20:21.037Z",
+  "generatedAt": "2026-12-23T19:16:50.124Z",
   "date": "2026-12-23",
   "counts": {
     "headlines": 62,
-    "stories": 59,
+    "stories": 57,
     "sources": 6,
-    "multiOutlet": 2
+    "multiOutlet": 4
   },
   "window": {
     "from": "2026-12-09T09:00:00.000Z",
-    "to": "2026-12-23T09:30:00.000Z"
+    "to": "2026-12-23T17:04:39.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 19,
+      "count": 18,
       "share": 32
     },
     {
       "id": "readout",
       "label": "Trial data",
       "count": 12,
-      "share": 20
+      "share": 21
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 12,
-      "share": 20
+      "share": 21
     },
     {
       "id": "regulatory",
@@ -39,20 +39,26 @@
     {
       "id": "people",
       "label": "People & policy",
-      "count": 5,
-      "share": 8
-    },
-    {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 2,
-      "share": 3
+      "count": 4,
+      "share": 7
     },
     {
       "id": "science",
       "label": "Science & tools",
       "count": 2,
-      "share": 3
+      "share": 4
+    },
+    {
+      "id": "funding",
+      "label": "Funding & IPOs",
+      "count": 1,
+      "share": 2
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 1,
+      "share": 2
     }
   ],
   "leads": [
@@ -96,6 +102,37 @@
       "score": 13
     },
     {
+      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+      "pubDate": "2026-12-23T14:43:37.000Z",
+      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$440M",
+        "currency": "$",
+        "usdM": 440
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca"
+      ],
+      "outlets": [
+        "STAT News (Biotech)",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
+          "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 9
+    },
+    {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "pubDate": "2026-12-22T15:46:59.000Z",
@@ -131,6 +168,36 @@
       "score": 9
     },
     {
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "pubDate": "2026-12-23T12:42:00.000Z",
+      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Incyte",
+        "Merck",
+        "Moderna",
+        "Regeneron"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
+    },
+    {
       "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
       "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
       "pubDate": "2026-12-22T15:53:40.000Z",
@@ -151,54 +218,6 @@
       "phase": null,
       "companies": [
         "Rhythm"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
-      "link": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
-      "pubDate": "2026-12-22T15:37:27.000Z",
-      "summary": "Gilead Sciences and Formation Bio are adding to their pipelines in separate deals announced this week. Gilead bought a preclinical protein therapeutic for $80 million from small San Diego biotech Tentarix Biotherapeutics, the latter company ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$80 million",
-        "currency": "$",
-        "usdM": 80
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Gilead"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
-      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
-      "pubDate": "2026-12-22T12:00:55.000Z",
-      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$440 million",
-        "currency": "$",
-        "usdM": 440
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
       ],
       "outlets": [
         "Endpoints News"
@@ -248,6 +267,37 @@
       "score": 13
     },
     {
+      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
+      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
+      "pubDate": "2026-12-23T14:43:37.000Z",
+      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$440M",
+        "currency": "$",
+        "usdM": 440
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca"
+      ],
+      "outlets": [
+        "STAT News (Biotech)",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
+          "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+          "source": "STAT News (Biotech)"
+        }
+      ],
+      "score": 9
+    },
+    {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "pubDate": "2026-12-22T15:46:59.000Z",
@@ -281,6 +331,36 @@
         }
       ],
       "score": 9
+    },
+    {
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "pubDate": "2026-12-23T12:42:00.000Z",
+      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Incyte",
+        "Merck",
+        "Moderna",
+        "Regeneron"
+      ],
+      "outlets": [
+        "BioPharma Dive",
+        "Endpoints News"
+      ],
+      "merged": [
+        {
+          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+          "source": "Endpoints News"
+        }
+      ],
+      "score": 8
     },
     {
       "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
@@ -335,30 +415,6 @@
       "score": 6
     },
     {
-      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
-      "pubDate": "2026-12-22T12:00:55.000Z",
-      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$440 million",
-        "currency": "$",
-        "usdM": 440
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 6
-    },
-    {
       "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
       "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "pubDate": "2026-12-21T18:05:00.000Z",
@@ -385,6 +441,71 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "The FDA's end-of-year trial modernization push",
+      "link": "https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/",
+      "pubDate": "2026-12-23T17:04:39.000Z",
+      "summary": "The FDA is closing out the year with a flurry of action aimed at improving clinical trial policies. It’s an area the agency has focused on all year. But the FDA’s work in the last ...",
+      "source": "Endpoints News",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+      "link": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+      "pubDate": "2026-12-23T16:03:07.000Z",
+      "summary": "Plus news about Pfizer, Servier, LeonaBio, Italfarmaco, JCR Pharmaceuticals, Foresee Pharmaceuticals, Mitovera, Protara Therapeutics and Camurus. MediciNova sinks on ALS failure: The company said its most advanced clinical trial, the Phase ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": {
+        "raw": "$403M",
+        "currency": "$",
+        "usdM": 403
+      },
+      "titleMoney": {
+        "raw": "$403M",
+        "currency": "$",
+        "usdM": 403
+      },
+      "phase": null,
+      "companies": [
+        "Pfizer",
+        "Servier"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+      "link": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "pubDate": "2026-12-23T16:01:00.000Z",
+      "summary": "A verdict for \"COMP360,\" a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "NIH testing addiction med naltrexone as a long Covid remedy",
@@ -465,27 +586,6 @@
       "score": 5
     },
     {
-      "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-      "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
-      "pubDate": "2026-12-22T11:45:36.000Z",
-      "summary": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Merck",
-        "Moderna"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "FDA drafts guidance on statistical methods for pediatric drug work",
       "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
       "pubDate": "2026-12-21T19:34:57.000Z",
@@ -522,26 +622,6 @@
       "score": 5
     },
     {
-      "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-      "link": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
-      "pubDate": "2026-12-21T15:41:00.000Z",
-      "summary": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Sarepta"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "FDA raises concerns about bias with Praxis trial",
       "link": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
       "pubDate": "2026-12-21T14:51:02.000Z",
@@ -573,26 +653,6 @@
       "companies": [],
       "outlets": [
         "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
-      "title": "Novo to undercut Lilly on price with new obesity drug",
-      "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-      "pubDate": "2026-12-18T16:53:00.000Z",
-      "summary": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Lilly"
-      ],
-      "outlets": [
-        "BioPharma Dive"
       ],
       "merged": [],
       "score": 5
@@ -884,6 +944,24 @@
       "score": 4
     },
     {
+      "title": "Where does Duchenne drug research go from here?",
+      "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+      "pubDate": "2026-12-23T15:01:00.000Z",
+      "summary": "Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder.",
+      "source": "BioPharma Dive",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
       "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
       "pubDate": "2026-12-23T09:30:00.000Z",
@@ -905,7 +983,7 @@
       "title": "AstraZeneca axes bispecific cancer drug in research setback",
       "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "pubDate": "2026-12-22T21:16:00.000Z",
-      "summary": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+      "summary": "The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
       "source": "BioPharma Dive",
       "bucket": "setback",
       "bucketLabel": "Cuts & setbacks",
@@ -994,42 +1072,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
-      "link": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
-      "pubDate": "2026-12-21T17:57:36.000Z",
-      "summary": "The German government's plans to reimburse drugmakers have been met with mixed reaction from companies, with some continuing to halt investment in the country while others make new pledges.",
-      "source": "Endpoints News",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings",
-      "link": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
-      "pubDate": "2026-12-21T16:46:51.000Z",
-      "summary": "The first biotechs to go through an initial public offering in 2027 could be a DNA damage response company and a blood vessel disorder startup. Artios Pharma…",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1065,12 +1107,21 @@
         "Amgen"
       ],
       "bucketLabel": "Deals & M&A"
+    },
+    {
+      "raw": "$403M",
+      "usdM": 403,
+      "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+      "link": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+      "source": "Endpoints News",
+      "companies": [],
+      "bucketLabel": "Funding & IPOs"
     }
   ],
   "companies": [
     {
       "name": "AstraZeneca",
-      "mentions": 5,
+      "mentions": 4,
       "buckets": [
         "Deals & M&A",
         "Trial data",
@@ -1101,14 +1152,24 @@
       "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
     },
     {
+      "name": "Incyte",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Trial data"
+      ],
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
+    },
+    {
       "name": "Merck",
       "mentions": 2,
       "buckets": [
         "Regulatory",
         "Trial data"
       ],
-      "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-      "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/"
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
     },
     {
       "name": "Moderna",
@@ -1117,8 +1178,18 @@
         "Regulatory",
         "Trial data"
       ],
-      "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-      "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/"
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
+    },
+    {
+      "name": "Regeneron",
+      "mentions": 2,
+      "buckets": [
+        "Regulatory",
+        "Trial data"
+      ],
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
     },
     {
       "name": "Vertex",
@@ -1158,25 +1229,7 @@
       "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/"
     },
     {
-      "name": "Incyte",
-      "mentions": 1,
-      "buckets": [
-        "Trial data"
-      ],
-      "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
-      "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/"
-    },
-    {
       "name": "Johnson & Johnson",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
-    },
-    {
-      "name": "Legend Biotech",
       "mentions": 1,
       "buckets": [
         "Regulatory"
@@ -1378,15 +1431,16 @@
     },
     {
       "date": "2026-12-23",
-      "stories": 59,
+      "stories": 57,
       "buckets": {
-        "other": 19,
+        "other": 18,
         "readout": 12,
         "deal": 12,
         "regulatory": 7,
-        "people": 5,
-        "setback": 2,
-        "science": 2
+        "people": 4,
+        "science": 2,
+        "funding": 1,
+        "setback": 1
       }
     }
   ]
