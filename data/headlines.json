@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:48:58.877Z",
+  "generatedAt": "2026-12-24T12:29:32.239Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+          "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+          "pubDate": "2026-12-24T11:42:29.000Z",
+          "description": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ..."
+        },
         {
           "title": "The FDA's end-of-year trial modernization push",
           "link": "https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
           "pubDate": "2026-12-21T19:34:57.000Z",
           "description": "The FDA released draft guidance Monday on how drugmakers can use certain statistical methods to extrapolate information from adult trials to aid in pediatric drug development. It’s the latest in a ..."
-        },
-        {
-          "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
-          "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
-          "pubDate": "2026-12-21T19:19:34.000Z",
-          "description": "GSK is pausing enrollment in all studies testing its Hansoh-licensed antibody-drug conjugate as it investigates safety concerns related to fatal sepsis cases. A spokesperson for the company said in a statement to Endpoints News Monday ..."
         }
       ]
     },
@@ -330,6 +330,12 @@
       "name": "Labiotech",
       "items": [
         {
+          "title": "When biotech makes Christmas miracles happen: third edition",
+          "link": "https://www.labiotech.eu/trends-news/biotech-miracle-3/",
+          "pubDate": "2026-12-23T10:15:48.000Z",
+          "description": "Find out about biotech stories where patients' lives were changed for the better, because at the end of the day, it is about them. The post When biotech makes Christmas miracles happen: third edition appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is str"
+        },
+        {
           "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
           "link": "https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/",
           "pubDate": "2026-12-22T14:00:00.000Z",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments/",
           "pubDate": "2026-12-09T14:00:00.000Z",
           "description": "For years, biotechs have been trying to develop medicines to cure the disease but much to no avail. Now, as clinical studies advance, there is hope. The post Huntington’s disease research: moving past setbacks appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or ow"
-        },
-        {
-          "title": "Preclinical Pulse: The research catching our eye in December 2026",
-          "link": "https://www.labiotech.eu/best-biotech/preclinical-pulse-december-2026/",
-          "pubDate": "2026-12-09T09:00:00.000Z",
-          "description": "Delve into Labiotech's preclinical pulse of December 2026 and find out what research caught our eye in the last month. The post Preclinical Pulse: The research catching our eye in December 2026 appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly "
         }
       ]
     }

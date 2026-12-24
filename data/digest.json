@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T23:48:59.754Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T12:29:33.103Z",
+  "date": "2026-12-24",
   "counts": {
     "headlines": 62,
     "stories": 57,
@@ -8,8 +8,8 @@
     "multiOutlet": 4
   },
   "window": {
-    "from": "2026-12-09T09:00:00.000Z",
-    "to": "2026-12-23T17:04:39.000Z"
+    "from": "2026-12-09T14:00:00.000Z",
+    "to": "2026-12-24T11:42:29.000Z"
   },
   "buckets": [
     {
@@ -198,26 +198,27 @@
       "score": 8
     },
     {
-      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
-      "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
-      "pubDate": "2026-12-22T15:53:40.000Z",
-      "summary": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "pubDate": "2026-12-24T11:42:29.000Z",
+      "summary": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ...",
       "source": "Endpoints News",
       "bucket": "deal",
       "bucketLabel": "Deals & M&A",
       "money": {
-        "raw": "$10.1B",
+        "raw": "$374M",
         "currency": "$",
-        "usdM": 10100
+        "usdM": 374
       },
       "titleMoney": {
-        "raw": "$10.1B",
+        "raw": "$374M",
         "currency": "$",
-        "usdM": 10100
+        "usdM": 374
       },
       "phase": null,
       "companies": [
-        "Rhythm"
+        "AstraZeneca",
+        "Ionis"
       ],
       "outlets": [
         "Endpoints News"
@@ -361,6 +362,35 @@
         }
       ],
       "score": 8
+    },
+    {
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "pubDate": "2026-12-24T11:42:29.000Z",
+      "summary": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ...",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$374M",
+        "currency": "$",
+        "usdM": 374
+      },
+      "titleMoney": {
+        "raw": "$374M",
+        "currency": "$",
+        "usdM": 374
+      },
+      "phase": null,
+      "companies": [
+        "AstraZeneca",
+        "Ionis"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
     },
     {
       "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
@@ -829,27 +859,6 @@
       "score": 4
     },
     {
-      "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
-      "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
-      "pubDate": "2026-12-21T19:19:34.000Z",
-      "summary": "GSK is pausing enrollment in all studies testing its Hansoh-licensed antibody-drug conjugate as it investigates safety concerns related to fatal sepsis cases.",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "GSK",
-        "Hansoh"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 4
-    },
-    {
       "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
       "link": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "pubDate": "2026-12-21T17:15:00.000Z",
@@ -962,6 +971,24 @@
       "score": 3
     },
     {
+      "title": "When biotech makes Christmas miracles happen: third edition",
+      "link": "https://www.labiotech.eu/trends-news/biotech-miracle-3/",
+      "pubDate": "2026-12-23T10:15:48.000Z",
+      "summary": "Find out about biotech stories where patients' lives were changed for the better, because at the end of the day, it is about them.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
       "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
       "pubDate": "2026-12-23T09:30:00.000Z",
@@ -1052,26 +1079,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
-      "link": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
-      "pubDate": "2026-12-22T12:13:21.000Z",
-      "summary": "AstraZeneca and MacroGenics are ending development of their respective PD-1xCTLA-4 bispecific antibodies for cancer in a major blow to the troubled drug class.",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1116,12 +1123,24 @@
       "source": "Endpoints News",
       "companies": [],
       "bucketLabel": "Funding & IPOs"
+    },
+    {
+      "raw": "$374M",
+      "usdM": 374,
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "source": "Endpoints News",
+      "companies": [
+        "AstraZeneca",
+        "Ionis"
+      ],
+      "bucketLabel": "Deals & M&A"
     }
   ],
   "companies": [
     {
       "name": "AstraZeneca",
-      "mentions": 4,
+      "mentions": 5,
       "buckets": [
         "Deals & M&A",
         "Trial data",
@@ -1132,16 +1151,6 @@
       "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/"
     },
     {
-      "name": "GSK",
-      "mentions": 3,
-      "buckets": [
-        "Everything else",
-        "Deals & M&A"
-      ],
-      "title": "GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
-      "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss"
-    },
-    {
       "name": "Gilead",
       "mentions": 2,
       "buckets": [
@@ -1150,6 +1159,16 @@
       ],
       "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
       "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
+    },
+    {
+      "name": "GSK",
+      "mentions": 2,
+      "buckets": [
+        "Everything else",
+        "Deals & M&A"
+      ],
+      "title": "GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+      "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss"
     },
     {
       "name": "Incyte",
@@ -1220,13 +1239,13 @@
       "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/"
     },
     {
-      "name": "Hansoh",
+      "name": "Ionis",
       "mentions": 1,
       "buckets": [
         "Deals & M&A"
       ],
-      "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
-      "link": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/"
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/"
     },
     {
       "name": "Johnson & Johnson",
@@ -1249,20 +1268,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-10",
-      "stories": 58,
-      "buckets": {
-        "other": 24,
-        "deal": 8,
-        "readout": 7,
-        "regulatory": 6,
-        "funding": 4,
-        "setback": 4,
-        "science": 3,
-        "people": 2
-      }
-    },
     {
       "date": "2026-12-11",
       "stories": 58,
@@ -1431,6 +1436,20 @@
     },
     {
       "date": "2026-12-23",
+      "stories": 57,
+      "buckets": {
+        "other": 18,
+        "readout": 12,
+        "deal": 12,
+        "regulatory": 7,
+        "people": 4,
+        "science": 2,
+        "funding": 1,
+        "setback": 1
+      }
+    },
+    {
+      "date": "2026-12-24",
       "stories": 57,
       "buckets": {
         "other": 18,
