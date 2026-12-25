@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:41:28.311Z",
+  "generatedAt": "2026-12-25T12:15:27.877Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -330,6 +330,12 @@
       "name": "Labiotech",
       "items": [
         {
+          "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+          "link": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+          "pubDate": "2026-12-24T08:29:45.000Z",
+          "description": "The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech. The post The best biotech conversations of 2026: highlights from a year of Beyond Biotech appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written per"
+        },
+        {
           "title": "When biotech makes Christmas miracles happen: third edition",
           "link": "https://www.labiotech.eu/trends-news/biotech-miracle-3/",
           "pubDate": "2026-12-23T10:15:48.000Z",
@@ -394,12 +400,6 @@
           "link": "https://www.labiotech.eu/podcast/ai-drug-discovery-what-works-what-doesnt-and-whats-next/",
           "pubDate": "2026-12-11T09:00:00.000Z",
           "description": "Today we're speaking with Curia, we'll talk about the state of the AI drug discovery market, and what the next few years could realistically bring. The post AI drug discovery: What works, what doesn’t, and what’s next appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author a"
-        },
-        {
-          "title": "Huntington’s disease research: moving past setbacks",
-          "link": "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments/",
-          "pubDate": "2026-12-09T14:00:00.000Z",
-          "description": "For years, biotechs have been trying to develop medicines to cure the disease but much to no avail. Now, as clinical studies advance, there is hope. The post Huntington’s disease research: moving past setbacks appeared first on Labiotech.eu. © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or ow"
         }
       ]
     }

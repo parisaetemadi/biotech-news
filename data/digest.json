@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:41:29.707Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T12:15:28.516Z",
+  "date": "2026-12-25",
   "counts": {
     "headlines": 62,
     "stories": 57,
@@ -8,7 +8,7 @@
     "multiOutlet": 4
   },
   "window": {
-    "from": "2026-12-09T14:00:00.000Z",
+    "from": "2026-12-11T09:00:00.000Z",
     "to": "2026-12-24T11:42:29.000Z"
   },
   "buckets": [
@@ -953,6 +953,24 @@
       "score": 4
     },
     {
+      "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+      "link": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+      "pubDate": "2026-12-24T08:29:45.000Z",
+      "summary": "The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech.",
+      "source": "Labiotech",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Labiotech"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Where does Duchenne drug research go from here?",
       "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
       "pubDate": "2026-12-23T15:01:00.000Z",
@@ -1058,24 +1076,6 @@
       "companies": [],
       "outlets": [
         "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
-      "link": "https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/",
-      "pubDate": "2026-12-22T14:00:00.000Z",
-      "summary": "Discover what makes North Carolina’s Research Triangle Park’s life sciences and biotech ecosystem so successful.",
-      "source": "Labiotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
       ],
       "merged": [],
       "score": 3
@@ -1269,20 +1269,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-11",
-      "stories": 58,
-      "buckets": {
-        "other": 20,
-        "deal": 11,
-        "readout": 7,
-        "regulatory": 6,
-        "funding": 4,
-        "setback": 4,
-        "people": 4,
-        "science": 2
-      }
-    },
-    {
       "date": "2026-12-12",
       "stories": 58,
       "buckets": {
@@ -1450,6 +1436,20 @@
     },
     {
       "date": "2026-12-24",
+      "stories": 57,
+      "buckets": {
+        "other": 18,
+        "readout": 12,
+        "deal": 12,
+        "regulatory": 7,
+        "people": 4,
+        "science": 2,
+        "funding": 1,
+        "setback": 1
+      }
+    },
+    {
+      "date": "2026-12-25",
       "stories": 57,
       "buckets": {
         "other": 18,
