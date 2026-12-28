@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:20:03.606Z",
+  "generatedAt": "2026-12-28T22:57:19.210Z",
   "date": "2026-12-28",
   "counts": {
     "headlines": 62,
@@ -9,14 +9,14 @@
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-24T11:42:29.000Z"
+    "to": "2026-12-28T18:00:22.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 18,
-      "share": 32
+      "count": 19,
+      "share": 33
     },
     {
       "id": "readout",
@@ -33,8 +33,8 @@
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 7,
-      "share": 12
+      "count": 6,
+      "share": 11
     },
     {
       "id": "people",
@@ -616,24 +616,6 @@
       "score": 5
     },
     {
-      "title": "FDA drafts guidance on statistical methods for pediatric drug work",
-      "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
-      "pubDate": "2026-12-21T19:34:57.000Z",
-      "summary": "The FDA released draft guidance Monday on how drugmakers can use certain statistical methods to extrapolate information from adult trials to aid in pediatric drug development.",
-      "source": "Endpoints News",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
       "link": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
       "pubDate": "2026-12-21T16:29:51.000Z",
@@ -951,6 +933,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+      "link": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+      "pubDate": "2026-12-28T18:00:22.000Z",
+      "summary": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
@@ -1452,10 +1452,10 @@
       "date": "2026-12-28",
       "stories": 57,
       "buckets": {
-        "other": 18,
+        "other": 19,
         "readout": 12,
         "deal": 12,
-        "regulatory": 7,
+        "regulatory": 6,
         "people": 4,
         "science": 2,
         "funding": 1,

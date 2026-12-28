@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:20:02.708Z",
+  "generatedAt": "2026-12-28T22:57:17.669Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+          "link": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+          "pubDate": "2026-12-28T18:00:22.000Z",
+          "description": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ..."
+        },
         {
           "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
           "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
           "pubDate": "2026-12-22T11:45:36.000Z",
           "description": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ..."
-        },
-        {
-          "title": "FDA drafts guidance on statistical methods for pediatric drug work",
-          "link": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
-          "pubDate": "2026-12-21T19:34:57.000Z",
-          "description": "The FDA released draft guidance Monday on how drugmakers can use certain statistical methods to extrapolate information from adult trials to aid in pediatric drug development. It’s the latest in a ..."
         }
       ]
     },
