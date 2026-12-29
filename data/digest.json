@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T13:33:32.390Z",
+  "generatedAt": "2026-12-29T20:27:16.520Z",
   "date": "2026-12-29",
   "counts": {
     "headlines": 62,
-    "stories": 57,
+    "stories": 58,
     "sources": 6,
-    "multiOutlet": 4
+    "multiOutlet": 3
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-28T18:00:22.000Z"
+    "to": "2026-12-29T19:25:45.000Z"
   },
   "buckets": [
     {
@@ -34,7 +34,7 @@
       "id": "regulatory",
       "label": "Regulatory",
       "count": 6,
-      "share": 11
+      "share": 10
     },
     {
       "id": "people",
@@ -43,20 +43,20 @@
       "share": 7
     },
     {
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 2,
+      "share": 3
+    },
+    {
       "id": "science",
       "label": "Science & tools",
       "count": 2,
-      "share": 4
+      "share": 3
     },
     {
       "id": "funding",
       "label": "Funding & IPOs",
-      "count": 1,
-      "share": 2
-    },
-    {
-      "id": "setback",
-      "label": "Cuts & setbacks",
       "count": 1,
       "share": 2
     }
@@ -168,36 +168,6 @@
       "score": 9
     },
     {
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-      "pubDate": "2026-12-23T12:42:00.000Z",
-      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Incyte",
-        "Merck",
-        "Moderna",
-        "Regeneron"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
-    },
-    {
       "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
       "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
       "pubDate": "2026-12-24T11:42:29.000Z",
@@ -219,6 +189,34 @@
       "companies": [
         "AstraZeneca",
         "Ionis"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+      "link": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+      "pubDate": "2026-12-22T15:53:40.000Z",
+      "summary": "An appetite and energy control center in the hypothalamus has long interested drugmakers, but it took decades for a treatment breakthrough in the melanocortin-4 receptor (MC4R) field.",
+      "source": "Endpoints News",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "titleMoney": {
+        "raw": "$10.1B",
+        "currency": "$",
+        "usdM": 10100
+      },
+      "phase": null,
+      "companies": [
+        "Rhythm"
       ],
       "outlets": [
         "Endpoints News"
@@ -332,36 +330,6 @@
         }
       ],
       "score": 9
-    },
-    {
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-      "pubDate": "2026-12-23T12:42:00.000Z",
-      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
-      "source": "BioPharma Dive",
-      "bucket": "regulatory",
-      "bucketLabel": "Regulatory",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "Incyte",
-        "Merck",
-        "Moderna",
-        "Regeneron"
-      ],
-      "outlets": [
-        "BioPharma Dive",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
-          "source": "Endpoints News"
-        }
-      ],
-      "score": 8
     },
     {
       "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
@@ -531,6 +499,29 @@
       "titleMoney": null,
       "phase": null,
       "companies": [],
+      "outlets": [
+        "BioPharma Dive"
+      ],
+      "merged": [],
+      "score": 5
+    },
+    {
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "pubDate": "2026-12-23T12:42:00.000Z",
+      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
+      "source": "BioPharma Dive",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Incyte",
+        "Merck",
+        "Moderna",
+        "Regeneron"
+      ],
       "outlets": [
         "BioPharma Dive"
       ],
@@ -935,6 +926,26 @@
       "score": 4
     },
     {
+      "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+      "link": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+      "pubDate": "2026-12-29T19:25:45.000Z",
+      "summary": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case.",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Moderna"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Former HHS spokesperson calls Trump administration 'a joke'",
       "link": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
       "pubDate": "2026-12-28T18:00:22.000Z",
@@ -1061,24 +1072,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "A year of ‘AI doctors’",
-      "link": "https://endpoints.news/a-year-of-ai-doctors/",
-      "pubDate": "2026-12-22T14:56:51.000Z",
-      "summary": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
-      "source": "Endpoints News",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1151,6 +1144,17 @@
       "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/"
     },
     {
+      "name": "Moderna",
+      "mentions": 3,
+      "buckets": [
+        "Regulatory",
+        "Trial data",
+        "Cuts & setbacks"
+      ],
+      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
+    },
+    {
       "name": "Gilead",
       "mentions": 2,
       "buckets": [
@@ -1182,16 +1186,6 @@
     },
     {
       "name": "Merck",
-      "mentions": 2,
-      "buckets": [
-        "Regulatory",
-        "Trial data"
-      ],
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-      "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
-    },
-    {
-      "name": "Moderna",
       "mentions": 2,
       "buckets": [
         "Regulatory",
@@ -1450,16 +1444,16 @@
     },
     {
       "date": "2026-12-29",
-      "stories": 57,
+      "stories": 58,
       "buckets": {
         "other": 19,
         "readout": 12,
         "deal": 12,
         "regulatory": 6,
         "people": 4,
+        "setback": 2,
         "science": 2,
-        "funding": 1,
-        "setback": 1
+        "funding": 1
       }
     }
   ]

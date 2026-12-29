@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:33:31.588Z",
+  "generatedAt": "2026-12-29T20:27:15.675Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+          "link": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+          "pubDate": "2026-12-29T19:25:45.000Z",
+          "description": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case. A federal appeals court for the federal ..."
+        },
         {
           "title": "Former HHS spokesperson calls Trump administration 'a joke'",
           "link": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
           "pubDate": "2026-12-22T12:00:55.000Z",
           "description": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ..."
-        },
-        {
-          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
-          "link": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
-          "pubDate": "2026-12-22T11:45:36.000Z",
-          "description": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ..."
         }
       ]
     },
