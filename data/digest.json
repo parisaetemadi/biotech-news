@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:55:33.145Z",
+  "generatedAt": "2026-12-30T12:52:11.095Z",
   "date": "2026-12-30",
   "counts": {
     "headlines": 62,
@@ -9,7 +9,7 @@
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-29T19:25:45.000Z"
+    "to": "2026-12-30T09:30:00.000Z"
   },
   "buckets": [
     {
@@ -33,14 +33,14 @@
     {
       "id": "regulatory",
       "label": "Regulatory",
-      "count": 6,
-      "share": 10
+      "count": 7,
+      "share": 12
     },
     {
       "id": "people",
       "label": "People & policy",
-      "count": 4,
-      "share": 7
+      "count": 3,
+      "share": 5
     },
     {
       "id": "setback",
@@ -439,6 +439,24 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "3 key issues to watch at the FDA in 2027",
+      "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+      "pubDate": "2026-12-30T09:30:00.000Z",
+      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+      "source": "STAT News (Biotech)",
+      "bucket": "regulatory",
+      "bucketLabel": "Regulatory",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "The FDA's end-of-year trial modernization push",
@@ -1054,24 +1072,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "FDA acting chief of staff to resign next month",
-      "link": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
-      "pubDate": "2026-12-22T17:19:32.000Z",
-      "summary": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ...",
-      "source": "Endpoints News",
-      "bucket": "people",
-      "bucketLabel": "People & policy",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Endpoints News"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1449,8 +1449,8 @@
         "other": 19,
         "readout": 12,
         "deal": 12,
-        "regulatory": 6,
-        "people": 4,
+        "regulatory": 7,
+        "people": 3,
         "setback": 2,
         "science": 2,
         "funding": 1
