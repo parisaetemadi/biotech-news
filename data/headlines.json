@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:53:03.551Z",
+  "generatedAt": "2026-12-31T00:35:22.043Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,12 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Oura refreshes registration filing months after postponing IPO",
+          "link": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+          "pubDate": "2026-12-30T20:11:10.000Z",
+          "description": "Three months after Oura pulled its initial public offering, the smart ring maker on Wednesday filed an amended registration statement with the SEC. Oura in September delayed its public market debut at ..."
+        },
         {
           "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
           "link": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
@@ -92,12 +98,6 @@
           "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
           "pubDate": "2026-12-22T12:04:57.000Z",
           "description": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti. Regulators greenlit anito-cel, which will be ..."
-        },
-        {
-          "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-          "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
-          "pubDate": "2026-12-22T12:00:55.000Z",
-          "description": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ..."
         }
       ]
     },

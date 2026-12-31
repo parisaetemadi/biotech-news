@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-30T19:53:04.501Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T00:35:23.371Z",
+  "date": "2026-12-31",
   "counts": {
     "headlines": 62,
-    "stories": 58,
+    "stories": 59,
     "sources": 6,
-    "multiOutlet": 3
+    "multiOutlet": 2
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-30T09:30:00.000Z"
+    "to": "2026-12-30T20:11:10.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
       "count": 19,
-      "share": 33
+      "share": 32
     },
     {
       "id": "readout",
       "label": "Trial data",
       "count": 12,
-      "share": 21
+      "share": 20
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 12,
-      "share": 21
+      "share": 20
     },
     {
       "id": "regulatory",
@@ -43,6 +43,12 @@
       "share": 5
     },
     {
+      "id": "funding",
+      "label": "Funding & IPOs",
+      "count": 2,
+      "share": 3
+    },
+    {
       "id": "setback",
       "label": "Cuts & setbacks",
       "count": 2,
@@ -53,12 +59,6 @@
       "label": "Science & tools",
       "count": 2,
       "share": 3
-    },
-    {
-      "id": "funding",
-      "label": "Funding & IPOs",
-      "count": 1,
-      "share": 2
     }
   ],
   "leads": [
@@ -100,37 +100,6 @@
         }
       ],
       "score": 13
-    },
-    {
-      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
-      "pubDate": "2026-12-23T14:43:37.000Z",
-      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$440M",
-        "currency": "$",
-        "usdM": 440
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "STAT News (Biotech)",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
-          "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 9
     },
     {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
@@ -192,6 +161,30 @@
       ],
       "outlets": [
         "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
+      "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+      "pubDate": "2026-12-23T14:43:37.000Z",
+      "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
+      "source": "STAT News (Biotech)",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$440M",
+        "currency": "$",
+        "usdM": 440
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 6
@@ -266,37 +259,6 @@
       "score": 13
     },
     {
-      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/",
-      "pubDate": "2026-12-23T14:43:37.000Z",
-      "summary": "SpliSense believes it has solved a longstanding challenge of delivering certain kinds of RNA therapies into the lungs, and now AstraZeneca has licensed one of its preclinical drug candidates for as much as $440 million ...",
-      "source": "Endpoints News",
-      "bucket": "deal",
-      "bucketLabel": "Deals & M&A",
-      "money": {
-        "raw": "$440M",
-        "currency": "$",
-        "usdM": 440
-      },
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "STAT News (Biotech)",
-        "Endpoints News"
-      ],
-      "merged": [
-        {
-          "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
-          "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
-        }
-      ],
-      "score": 9
-    },
-    {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
       "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "pubDate": "2026-12-22T15:46:59.000Z",
@@ -356,6 +318,30 @@
       ],
       "outlets": [
         "Endpoints News"
+      ],
+      "merged": [],
+      "score": 6
+    },
+    {
+      "title": "AstraZeneca licenses RNA therapy for respiratory diseases",
+      "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+      "pubDate": "2026-12-23T14:43:37.000Z",
+      "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
+      "source": "STAT News (Biotech)",
+      "bucket": "deal",
+      "bucketLabel": "Deals & M&A",
+      "money": {
+        "raw": "$440M",
+        "currency": "$",
+        "usdM": 440
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "AstraZeneca"
+      ],
+      "outlets": [
+        "STAT News (Biotech)"
       ],
       "merged": [],
       "score": 6
@@ -944,6 +930,24 @@
       "score": 4
     },
     {
+      "title": "Oura refreshes registration filing months after postponing IPO",
+      "link": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+      "pubDate": "2026-12-30T20:11:10.000Z",
+      "summary": "Three months after Oura pulled its initial public offering, the smart ring maker on Wednesday filed an amended registration statement with the SEC. Oura in September delayed its public market debut at ...",
+      "source": "Endpoints News",
+      "bucket": "funding",
+      "bucketLabel": "Funding & IPOs",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
       "link": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
       "pubDate": "2026-12-29T19:25:45.000Z",
@@ -1052,26 +1056,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "AstraZeneca axes bispecific cancer drug in research setback",
-      "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
-      "pubDate": "2026-12-22T21:16:00.000Z",
-      "summary": "The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
-      "source": "BioPharma Dive",
-      "bucket": "setback",
-      "bucketLabel": "Cuts & setbacks",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [
-        "AstraZeneca"
-      ],
-      "outlets": [
-        "BioPharma Dive"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1140,8 +1124,8 @@
         "Cuts & setbacks",
         "Everything else"
       ],
-      "title": "AstraZeneca licenses Israeli startup's inhaled RNA therapy",
-      "link": "https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/"
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/"
     },
     {
       "name": "Moderna",
@@ -1262,19 +1246,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-17",
-      "stories": 59,
-      "buckets": {
-        "other": 19,
-        "readout": 11,
-        "deal": 11,
-        "people": 6,
-        "science": 6,
-        "regulatory": 4,
-        "funding": 2
-      }
-    },
     {
       "date": "2026-12-18",
       "stories": 61,
@@ -1454,6 +1425,20 @@
         "setback": 2,
         "science": 2,
         "funding": 1
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "stories": 59,
+      "buckets": {
+        "other": 19,
+        "readout": 12,
+        "deal": 12,
+        "regulatory": 7,
+        "people": 3,
+        "funding": 2,
+        "setback": 2,
+        "science": 2
       }
     }
   ]
