@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T13:08:34.601Z",
+  "generatedAt": "2026-12-31T20:11:45.954Z",
   "date": "2026-12-31",
   "counts": {
     "headlines": 62,
-    "stories": 59,
+    "stories": 60,
     "sources": 6,
     "multiOutlet": 2
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-31T09:30:00.000Z"
+    "to": "2026-12-31T15:54:51.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
       "count": 20,
-      "share": 34
+      "share": 33
     },
     {
       "id": "deal",
@@ -28,13 +28,19 @@
       "id": "readout",
       "label": "Trial data",
       "count": 11,
-      "share": 19
+      "share": 18
     },
     {
       "id": "regulatory",
       "label": "Regulatory",
       "count": 7,
       "share": 12
+    },
+    {
+      "id": "setback",
+      "label": "Cuts & setbacks",
+      "count": 3,
+      "share": 5
     },
     {
       "id": "people",
@@ -49,12 +55,6 @@
       "share": 3
     },
     {
-      "id": "setback",
-      "label": "Cuts & setbacks",
-      "count": 2,
-      "share": 3
-    },
-    {
       "id": "science",
       "label": "Science & tools",
       "count": 2,
@@ -63,11 +63,11 @@
   ],
   "leads": [
     {
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+      "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
       "pubDate": "2026-12-22T17:06:00.000Z",
-      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
-      "source": "Endpoints News",
+      "summary": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
+      "source": "STAT News (Biotech)",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": {
@@ -78,28 +78,20 @@
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Gilead",
-        "Johnson & Johnson",
-        "Legend Biotech"
+        "Gilead"
       ],
       "outlets": [
         "BioPharma Dive",
-        "STAT News (Biotech)",
-        "Endpoints News"
+        "STAT News (Biotech)"
       ],
       "merged": [
         {
           "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
           "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
           "source": "BioPharma Dive"
-        },
-        {
-          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
         }
       ],
-      "score": 13
+      "score": 10
     },
     {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
@@ -220,11 +212,11 @@
   ],
   "stories": [
     {
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+      "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
       "pubDate": "2026-12-22T17:06:00.000Z",
-      "summary": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti.",
-      "source": "Endpoints News",
+      "summary": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
+      "source": "STAT News (Biotech)",
       "bucket": "regulatory",
       "bucketLabel": "Regulatory",
       "money": {
@@ -235,28 +227,20 @@
       "titleMoney": null,
       "phase": null,
       "companies": [
-        "Gilead",
-        "Johnson & Johnson",
-        "Legend Biotech"
+        "Gilead"
       ],
       "outlets": [
         "BioPharma Dive",
-        "STAT News (Biotech)",
-        "Endpoints News"
+        "STAT News (Biotech)"
       ],
       "merged": [
         {
           "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
           "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
           "source": "BioPharma Dive"
-        },
-        {
-          "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-          "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-          "source": "STAT News (Biotech)"
         }
       ],
-      "score": 13
+      "score": 10
     },
     {
       "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
@@ -425,6 +409,30 @@
       ],
       "merged": [],
       "score": 6
+    },
+    {
+      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "link": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+      "pubDate": "2026-12-31T14:12:16.000Z",
+      "summary": "Eli Lilly is cutting the price of its obesity shot Zepbound — the biggest-selling obesity drug in existence — by $100 for the first two months, a move that could curb sales of Novo’s box-fresh rival medicine ...",
+      "source": "Endpoints News",
+      "bucket": "setback",
+      "bucketLabel": "Cuts & setbacks",
+      "money": {
+        "raw": "$100",
+        "currency": "$",
+        "usdM": 100
+      },
+      "titleMoney": null,
+      "phase": null,
+      "companies": [
+        "Eli Lilly"
+      ],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 5
     },
     {
       "title": "3 key issues to watch at the FDA in 2027",
@@ -912,6 +920,24 @@
       "score": 4
     },
     {
+      "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+      "link": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+      "pubDate": "2026-12-31T15:54:51.000Z",
+      "summary": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.",
+      "source": "Endpoints News",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "Endpoints News"
+      ],
+      "merged": [],
+      "score": 3
+    },
+    {
       "title": "The top medical advances of 2026",
       "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
       "pubDate": "2026-12-31T09:30:00.000Z",
@@ -1020,42 +1046,6 @@
       ],
       "merged": [],
       "score": 3
-    },
-    {
-      "title": "When biotech makes Christmas miracles happen: third edition",
-      "link": "https://www.labiotech.eu/trends-news/biotech-miracle-3/",
-      "pubDate": "2026-12-23T10:15:48.000Z",
-      "summary": "Find out about biotech stories where patients' lives were changed for the better, because at the end of the day, it is about them.",
-      "source": "Labiotech",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "Labiotech"
-      ],
-      "merged": [],
-      "score": 3
-    },
-    {
-      "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
-      "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
-      "pubDate": "2026-12-23T09:30:00.000Z",
-      "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
-      "source": "STAT News (Biotech)",
-      "bucket": "other",
-      "bucketLabel": "Everything else",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 3
     }
   ],
   "deals": [
@@ -1117,12 +1107,11 @@
   "companies": [
     {
       "name": "AstraZeneca",
-      "mentions": 5,
+      "mentions": 4,
       "buckets": [
         "Deals & M&A",
         "Trial data",
-        "Cuts & setbacks",
-        "Everything else"
+        "Cuts & setbacks"
       ],
       "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
       "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/"
@@ -1145,8 +1134,8 @@
         "Regulatory",
         "Deals & M&A"
       ],
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
+      "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss"
     },
     {
       "name": "GSK",
@@ -1217,6 +1206,15 @@
       "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/"
     },
     {
+      "name": "Eli Lilly",
+      "mentions": 1,
+      "buckets": [
+        "Cuts & setbacks"
+      ],
+      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "link": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/"
+    },
+    {
       "name": "Ionis",
       "mentions": 1,
       "buckets": [
@@ -1224,15 +1222,6 @@
       ],
       "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
       "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/"
-    },
-    {
-      "name": "Johnson & Johnson",
-      "mentions": 1,
-      "buckets": [
-        "Regulatory"
-      ],
-      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-      "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
     }
   ],
   "phases": [
@@ -1429,15 +1418,15 @@
     },
     {
       "date": "2026-12-31",
-      "stories": 59,
+      "stories": 60,
       "buckets": {
         "other": 20,
         "deal": 12,
         "readout": 11,
         "regulatory": 7,
+        "setback": 3,
         "people": 3,
         "funding": 2,
-        "setback": 2,
         "science": 2
       }
     }

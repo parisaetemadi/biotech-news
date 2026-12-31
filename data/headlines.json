@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:08:33.457Z",
+  "generatedAt": "2026-12-31T20:11:44.774Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -9,6 +9,18 @@
     "endpoints": {
       "name": "Endpoints News",
       "items": [
+        {
+          "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+          "link": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+          "pubDate": "2026-12-31T15:54:51.000Z",
+          "description": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion. The Cambridge, MA-based biotech said on the penultimate day of ..."
+        },
+        {
+          "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+          "link": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+          "pubDate": "2026-12-31T14:12:16.000Z",
+          "description": "Eli Lilly is cutting the price of its obesity shot Zepbound — the biggest-selling obesity drug in existence — by $100 for the first two months, a move that could curb sales of Novo’s box-fresh rival medicine ..."
+        },
         {
           "title": "Oura refreshes registration filing months after postponing IPO",
           "link": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
@@ -86,18 +98,6 @@
           "link": "https://endpoints.news/a-year-of-ai-doctors/",
           "pubDate": "2026-12-22T14:56:51.000Z",
           "description": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ..."
-        },
-        {
-          "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
-          "link": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
-          "pubDate": "2026-12-22T12:13:21.000Z",
-          "description": "AstraZeneca and MacroGenics are ending development of their respective PD-1xCTLA-4 bispecific antibodies for cancer in a major blow to the troubled drug class. AstraZeneca said Tuesday it is dropping volrustomig based ..."
-        },
-        {
-          "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
-          "link": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
-          "pubDate": "2026-12-22T12:04:57.000Z",
-          "description": "The FDA has approved a new multiple myeloma cell therapy from Gilead that’s expected to challenge the market-leader, Johnson & Johnson and Legend Biotech’s Carvykti. Regulators greenlit anito-cel, which will be ..."
         }
       ]
     },
