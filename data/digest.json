@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:35:23.371Z",
+  "generatedAt": "2026-12-31T13:08:34.601Z",
   "date": "2026-12-31",
   "counts": {
     "headlines": 62,
@@ -9,26 +9,26 @@
   },
   "window": {
     "from": "2026-12-11T09:00:00.000Z",
-    "to": "2026-12-30T20:11:10.000Z"
+    "to": "2026-12-31T09:30:00.000Z"
   },
   "buckets": [
     {
       "id": "other",
       "label": "Everything else",
-      "count": 19,
-      "share": 32
-    },
-    {
-      "id": "readout",
-      "label": "Trial data",
-      "count": 12,
-      "share": 20
+      "count": 20,
+      "share": 34
     },
     {
       "id": "deal",
       "label": "Deals & M&A",
       "count": 12,
       "share": 20
+    },
+    {
+      "id": "readout",
+      "label": "Trial data",
+      "count": 11,
+      "share": 19
     },
     {
       "id": "regulatory",
@@ -800,24 +800,6 @@
       "score": 5
     },
     {
-      "title": "Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-      "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-      "pubDate": "2026-12-16T09:30:00.000Z",
-      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
-      "source": "STAT News (Biotech)",
-      "bucket": "readout",
-      "bucketLabel": "Trial data",
-      "money": null,
-      "titleMoney": null,
-      "phase": null,
-      "companies": [],
-      "outlets": [
-        "STAT News (Biotech)"
-      ],
-      "merged": [],
-      "score": 5
-    },
-    {
       "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
       "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "pubDate": "2026-12-22T12:00:00.000Z",
@@ -928,6 +910,24 @@
       ],
       "merged": [],
       "score": 4
+    },
+    {
+      "title": "The top medical advances of 2026",
+      "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "pubDate": "2026-12-31T09:30:00.000Z",
+      "summary": "By any measure, 2026 was a banner year for medical innovation.",
+      "source": "STAT News (Biotech)",
+      "bucket": "other",
+      "bucketLabel": "Everything else",
+      "money": null,
+      "titleMoney": null,
+      "phase": null,
+      "companies": [],
+      "outlets": [
+        "STAT News (Biotech)"
+      ],
+      "merged": [],
+      "score": 3
     },
     {
       "title": "Oura refreshes registration filing months after postponing IPO",
@@ -1431,9 +1431,9 @@
       "date": "2026-12-31",
       "stories": 59,
       "buckets": {
-        "other": 19,
-        "readout": 12,
+        "other": 20,
         "deal": 12,
+        "readout": 11,
         "regulatory": 7,
         "people": 3,
         "funding": 2,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:35:22.043Z",
+  "generatedAt": "2026-12-31T13:08:33.457Z",
   "sources": {
     "fierce": {
       "name": "Fierce Biotech",
@@ -105,6 +105,12 @@
       "name": "STAT News (Biotech)",
       "items": [
         {
+          "title": "STAT+: The top medical advances of 2026",
+          "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+          "pubDate": "2026-12-31T09:30:00.000Z",
+          "description": "By any measure, 2026 was a banner year for medical innovation."
+        },
+        {
           "title": "STAT+: 3 key issues to watch at the FDA in 2027",
           "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
           "pubDate": "2026-12-30T09:30:00.000Z",
@@ -187,12 +193,6 @@
           "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
           "pubDate": "2026-12-16T12:00:00.000Z",
           "description": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
-        },
-        {
-          "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-          "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-          "pubDate": "2026-12-16T09:30:00.000Z",
-          "description": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
         }
       ]
     },
